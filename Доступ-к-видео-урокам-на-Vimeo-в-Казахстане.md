@@ -20,8 +20,9 @@ _**Что такое DNS?** DNS — это адресная книга инте�
 * https://www.tunnelbear.com/ (бесплатно до 1.5GB в месяц) — приложения для Win и OS X и мобильных устройств
 
 ### Платные
-* http://prostovpn.org/ ($1 в месяц) — 
-* https://www.getcloak.com/ (от $2.99 в месяц) — 
+* http://prostovpn.org/ ($1 в месяц)
+* https://vemeo.com/ ($3.95 в месяц)
+* https://www.getcloak.com/ (от $2.99 в месяц)
 * https://en.kebrum.com/prices (от $7 в месяц) — приложения для Win и OS X и мобильных устройств
 * http://frootvpn.com/ ( $4 в месяц) - приземление в Швеции и США
 
