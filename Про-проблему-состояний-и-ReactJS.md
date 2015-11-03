@@ -4,8 +4,8 @@ dlook [16:17]
 всем привет!
 недавно начал работать с ангуляром, это ж просто ящик пандоры O_o
 можно ли делать прокрутить самописную директиву ng-repeat-ом?
-```<my-directive name="{{ elem.name }}" icon="{{ elem.icon }}" ng-repeat="elem in elems"></my-directive>
-```
+<my-directive name="{{ elem.name }}" icon="{{ elem.icon }}" ng-repeat="elem in elems"></my-directive>
+
 
 just.sultanov [16:25] 
 насколько я помню в самой директиве это надо делать
