@@ -1,4 +1,4 @@
-\#computer_science, #fp, #lisp, #clojurescript, #data_sctructures
+\#computer_science, #fp, #lisp, #clojure, #clojurescript, #data_sctructures
 
 **shoxel [9:03 AM]**
 clojure - в чем его фишка?
@@ -149,260 +149,260 @@ lisp это семейство языков, а не конкретный язы
 **kirill.mokevnin [10:32 AM]**
 это гениальная штука
 
-azmesmparser [10:40 AM] 
+**azmesmparser [10:40 AM] **
 а что такое персистентные структуры данных? если по простому
 
-azmesmparser [10:40 AM]
+**azmesmparser [10:40 AM]**
 это цепочки эти?
 
-kirill.mokevnin [10:40 AM] 
+**kirill.mokevnin [10:40 AM] **
 нет
 
-kirill.mokevnin [10:40 AM]
+**kirill.mokevnin [10:40 AM]**
 вот представьте вы в фп языке
 
-kirill.mokevnin [10:40 AM]
+**kirill.mokevnin [10:40 AM]**
 изменять структуры нельзя
 
-kirill.mokevnin [10:40 AM]
+**kirill.mokevnin [10:40 AM]**
 только новая
 
-kirill.mokevnin [10:41 AM]
+**kirill.mokevnin [10:41 AM]**
 (append list value) - это код на псевдолиспе
 
-kirill.mokevnin [10:41 AM]
+**kirill.mokevnin [10:41 AM]**
 добавить в список значение
 
-kirill.mokevnin [10:41 AM]
+**kirill.mokevnin [10:41 AM]**
 он создаст новый список
 
-kirill.mokevnin [10:41 AM]
+**kirill.mokevnin [10:41 AM]**
 что будет если у вас список здоровый?
 
-azmesmparser [10:41 AM] 
+**azmesmparser [10:41 AM] **
 разрастется
 
-shoxel [10:42 AM] 
+**shoxel [10:42 AM]** 
 lazy и в пхп есть
 
-azmesmparser [10:42 AM] 
+**azmesmparser [10:42 AM] **
 там короче шаринг происходит да? я смотрел то видео про кложу
 
-andrey_ash [10:42 AM] 
+**andrey_ash [10:42 AM]** 
 много ресурсов на создания копии нового списка?
 
-kirill.mokevnin [10:42 AM] 
+**kirill.mokevnin [10:42 AM]** 
 если реализовывать язык в лоб то у вас каждый раз будет копироваться вся структура
 
-kirill.mokevnin [10:43 AM]
+**kirill.mokevnin [10:43 AM]**
 это был бы абсолютно неюзабельный язык
 
-kirill.mokevnin [10:43 AM]
+**kirill.mokevnin [10:43 AM]**
 так вот существуют персистентные структуры данных
 
-kirill.mokevnin [10:43 AM]
+**kirill.mokevnin [10:43 AM]**
 это один в один гит
 
-kirill.mokevnin [10:43 AM]
+**kirill.mokevnin [10:43 AM]**
 любая структура это дерево
 
-kirill.mokevnin [10:43 AM]
+**kirill.mokevnin [10:43 AM]**
 любое изменение добавляет новый узел
 
-kirill.mokevnin [10:43 AM]
+**kirill.mokevnin [10:43 AM]**
 считайте что это гит
 
-kirill.mokevnin [10:44 AM]
+**kirill.mokevnin [10:44 AM]**
 и у вас одновременно доступны все версии этой структуры
 
-kirill.mokevnin [10:44 AM]
+**kirill.mokevnin [10:44 AM]**
 и каждый кусок кода может работать с собственной версией
 
-andrey_ash [10:44 AM] 
+**andrey_ash [10:44 AM]** 
 а если вставить элемент в середину?)
 
-kirill.mokevnin [10:44 AM] 
+**kirill.mokevnin [10:44 AM]** 
 ну отпочковывается ветка
 
-kirill.mokevnin [10:44 AM]
+**kirill.mokevnin [10:44 AM]**
 вы с гитом не работали?)
 
-kirill.mokevnin [10:45 AM]
+**kirill.mokevnin [10:45 AM]**
 http://habrahabr.ru/post/113585/
 
 Персистентные структуры, часть 1: персистентный стек
 Я заметил, что на хабре было достаточно много постов о таких классических структурах данных, как стек, очередь, хип; рассматривались так же дерево отрезков и...
 
-kirill.mokevnin [10:45 AM]
+**kirill.mokevnin [10:45 AM]**
 с картинками
 
-shoxel [10:45 AM] 
+**shoxel [10:45 AM]** 
 =)))
 
-shoxel [10:45 AM]
+**shoxel [10:45 AM]**
 с картинками - ключевой аргумент. в избранное
 
-kirill.mokevnin [10:45 AM] 
+**kirill.mokevnin [10:45 AM]** 
 это надо один раз понять
 
-netxor [10:45 AM] 
+**netxor [10:45 AM]** 
 добавлю в архив эту беседу
 
-kirill.mokevnin [10:46 AM] 
+**kirill.mokevnin [10:46 AM]** 
 естественно эти структуры данных добавляют немного сложности
 
-kirill.mokevnin [10:46 AM]
+**kirill.mokevnin [10:46 AM]**
 вставка становится логарифмической
 
-kirill.mokevnin [10:46 AM]
+**kirill.mokevnin [10:46 AM]**
 в остальном они столь же эффективны
 
-kirill.mokevnin [10:47 AM]
+**kirill.mokevnin [10:47 AM]**
 хотя тут я больше жертва чтения блогов
 
-kirill.mokevnin [10:47 AM]
+**kirill.mokevnin [10:47 AM]**
 не могу прямо гарантировать цифры
 
-kirill.mokevnin [10:47 AM]
+**kirill.mokevnin [10:47 AM]**
 просто у меня много друзей кложуристов
 
-kirill.mokevnin [10:47 AM]
+**kirill.mokevnin [10:47 AM]**
 и тот же коля рыжиков )
 
-kirill.mokevnin [10:47 AM]
+**kirill.mokevnin [10:47 AM]**
 видео которого выше скинули
 
-shoxel [10:47 AM] 
+**shoxel [10:47 AM]** 
 Хочу понять графы,  есть хорошие ресурсы или лит-ра?
 
-kirill.mokevnin [10:47 AM] 
+**kirill.mokevnin [10:47 AM]** 
 но опять же с чем сравнивать, кложа работает на jvm
 
-kirill.mokevnin [10:47 AM]
+**kirill.mokevnin [10:47 AM]**
 что явно быстрее чем любой интепретируемый язык
 
-kirill.mokevnin [10:48 AM]
+**kirill.mokevnin [10:48 AM]**
 @rakhim: про графы подскажешь?
 
-kirill.mokevnin [10:48 AM]
+**kirill.mokevnin [10:48 AM]**
 тут кто нибудь пишет на js?
 
-kirill.mokevnin [10:48 AM]
+**kirill.mokevnin [10:48 AM]**
 вы слышали какую производительность можно получить используя персистентные структуры с реактом?
 
-kirill.mokevnin [10:48 AM]
+**kirill.mokevnin [10:48 AM]**
 за счет того что при сравнении структур достаточно сравнивать их id
 
-kirill.mokevnin [10:49 AM]
+**kirill.mokevnin [10:49 AM]**
 не надо проверять идентичность фактическую
 
-kirill.mokevnin [10:49 AM]
+**kirill.mokevnin [10:49 AM]**
 https://facebook.github.io/immutable-js/ в хекслете весь js построен на персистентных структурах данных
 
-ivanlemeshev [10:50 AM] 
+**ivanlemeshev [10:50 AM]** 
 вчера прошел на хекслете курс по реакту, теперь хочу разобраться с flux и попробовать что-то простое написать, посмотреть как это все равботает
 
-kirill.mokevnin [10:50 AM] 
+**kirill.mokevnin [10:50 AM]** 
 а еще есть вот такая фантастика https://github.com/clojure/clojurescript
 
 GitHub
 clojure/clojurescript
 clojurescript - Clojure to JS compiler
 
-kirill.mokevnin [10:50 AM]
+**kirill.mokevnin [10:50 AM]**
 о, как он, понятен?
 
-kirill.mokevnin [10:50 AM]
+**kirill.mokevnin [10:50 AM]**
 мы немного писали на кложескрипте в хекслете фронтенд
 
-nop [10:50 AM] 
+**nop [10:50 AM]** 
 У immutable-js есть проблемы с производительностью, судя по issue на GitHub-е.
 
-ivanlemeshev [10:50 AM] 
+**ivanlemeshev [10:50 AM]** 
 понятен, но очень базовый)
 
-kirill.mokevnin [10:51 AM] 
+**kirill.mokevnin [10:51 AM]** 
 ну как я уже говорил да они медленнее
 
-kirill.mokevnin [10:51 AM]
+**kirill.mokevnin [10:51 AM]**
 чем обычные
 
-kirill.mokevnin [10:51 AM]
+**kirill.mokevnin [10:51 AM]**
 но в целом они решают глобально проблему копирования при функциональных подходах
 
-kirill.mokevnin [10:51 AM]
+**kirill.mokevnin [10:51 AM]**
 и в определенных случаях дают очень мощные плюси
 
-kirill.mokevnin [10:51 AM]
+**kirill.mokevnin [10:51 AM]**
 как в том же реакте
 
-kirill.mokevnin [10:52 AM]
+**kirill.mokevnin [10:52 AM]**
 https://github.com/facebook/immutable-js/issues/656 )
 
 GitHub
 Why immutable.js has so magic power？ · Issue #656 · facebook/immutable-js · GitHub
 What is the reason we introduce immutable.js？ Where the immutable's power from？
 
-nop [10:52 AM] 
+**nop [10:52 AM]** 
 То есть, от clojurescript отказались на данный момент?
 
-kirill.mokevnin [10:53 AM] 
+**kirill.mokevnin [10:53 AM]** 
 да
 
-kirill.mokevnin [10:53 AM]
-Immutable.Range(1, Infinity)
- .skip(1000)
- .map(n => -n)
- .filter(n => n % 2 === 0)
- .take(2)
- .reduce((r, n) => r * n, 1);
-// 1006008
+**kirill.mokevnin [10:53 AM]**
+`Immutable.Range(1, Infinity)`
+ `.skip(1000)`
+ `.map(n => -n)`
+ `.filter(n => n % 2 === 0)`
+ `.take(2)`
+ `.reduce((r, n) => r * n, 1);`
+`// 1006008`
 
-kirill.mokevnin [10:53 AM]
+**kirill.mokevnin [10:53 AM]**
 @ivanlemeshev: ты оценишь красоту)
 
-kirill.mokevnin [10:53 AM]
+**kirill.mokevnin [10:53 AM]**
 еще заметьте что они позволяют работать с бесконечными коллекциями
 
-ivanlemeshev [10:53 AM] 
+**ivanlemeshev [10:53 AM]** 
 да, это круто)
 
-kirill.mokevnin [10:53 AM] 
+**kirill.mokevnin [10:53 AM]** 
 немного хаскеля
 
-andrey_ash [10:54 AM] 
+**andrey_ash [10:54 AM]** 
 а для чего хаскель в проекте?
 
-kirill.mokevnin [10:54 AM] 
+**kirill.mokevnin [10:54 AM]** 
 это я про бесконечные коллекции говорил “немного хаскеля"
 
-kirill.mokevnin [10:54 AM]
+**kirill.mokevnin [10:54 AM]**
 у нас нет хаскеля в проекте к сожалению
 
-kirill.mokevnin [10:54 AM]
+**kirill.mokevnin [10:54 AM]**
 так да, сравнение персистентных структур данных между собой это всегда O(1)
 
-kirill.mokevnin [10:55 AM]
+**kirill.mokevnin [10:55 AM]**
 обычные это проход полностью по структуре чтобы узнать идентичность
 
-kirill.mokevnin [10:55 AM]
+**kirill.mokevnin [10:55 AM]**
 @ivanlemeshev: не забудь вот это https://facebook.github.io/flux/docs/flux-utils.html
 Flux | Application Architecture for Building User Interfaces
 Application Architecture for Building User Interfaces
 
-kirill.mokevnin [10:55 AM]
+**kirill.mokevnin [10:55 AM]**
 обязательно с флюксом
 
-nop [10:56 AM] 
+**nop [10:56 AM]** 
 А почему clojurescript у вас не зашел?
 
-kirill.mokevnin [10:57 AM] 
+**kirill.mokevnin [10:57 AM]** 
 там много причин на самом деле
 
-ivanlemeshev [10:57 AM] 
+**ivanlemeshev [10:57 AM]** 
 @kirill.mokevnin: спасибо, добавил в закладки, прочитаю)
 
-rakhim [10:57 AM] 
+**rakhim [10:57 AM]** 
 @shoxel
 >Хочу понять графы,  есть хорошие ресурсы или лит-ра?
 Короткое интро есть у нас в курсе по алгоритмам https://ru.hexlet.io/courses/introduction_to_algorithms/lessons/graphs/theory_unit
@@ -412,7 +412,7 @@ rakhim [10:57 AM]
 
 + можно найти хорошие университетские курсы, графы обычно прячутся в курсах по дискретным структурам, алгоритмам, структурам данных, иногда в курсах по дискретной математике в целом (edited)
 
-kirill.mokevnin [10:57 AM] 
+**kirill.mokevnin [10:57 AM]** 
 я могу сразу сказать, что многие (и я конечно же) испытывают нереальное удовольствие пиша (писа?) код на любом лиспе
 
 kirill.mokevnin [10:57 AM]
