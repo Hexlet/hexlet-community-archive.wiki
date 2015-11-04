@@ -415,162 +415,162 @@ Application Architecture for Building User Interfaces
 **kirill.mokevnin [10:57 AM]** 
 я могу сразу сказать, что многие (и я конечно же) испытывают нереальное удовольствие пиша (писа?) код на любом лиспе
 
-kirill.mokevnin [10:57 AM]
+**kirill.mokevnin [10:57 AM]**
 и на кложе в том числе
 
-kirill.mokevnin [10:58 AM]
+**kirill.mokevnin [10:58 AM]**
 никакой другой язык так не будоражит и не приносит мега удовольствия
 
-kirill.mokevnin [10:58 AM]
+**kirill.mokevnin [10:58 AM]**
 даже объяснить это сложно
 
-kirill.mokevnin [10:58 AM]
+**kirill.mokevnin [10:58 AM]**
 и тот же clojurescript это правильный javascript как язык все круто
 
-kirill.mokevnin [10:58 AM]
+**kirill.mokevnin [10:58 AM]**
 проблемы там в другом
 
-kirill.mokevnin [10:58 AM]
+**kirill.mokevnin [10:58 AM]**
 знаете что такое интероп?
 
-ivanlemeshev [10:59 AM] 
+**ivanlemeshev [10:59 AM]** 
 нет
 
-rakhim [11:00 AM] 
+**rakhim [11:00 AM]** 
 чудесный язык, работающий поверх “чудесной” явы :simple_smile:
 
-kirill.mokevnin [11:00 AM] 
+**kirill.mokevnin [11:00 AM]** 
 interoperability
 
-kirill.mokevnin [11:00 AM]
+**kirill.mokevnin [11:00 AM]**
 Рахим, эт ты щас бы нарвался от явистов)
 
-kirill.mokevnin [11:00 AM]
+**kirill.mokevnin [11:00 AM]**
 поверх явы там никто не работает
 
-kirill.mokevnin [11:00 AM]
+**kirill.mokevnin [11:00 AM]**
 поверх jvm
 
-kirill.mokevnin [11:00 AM]
+**kirill.mokevnin [11:00 AM]**
 которая крутая
 
-ivanlemeshev [11:01 AM] 
+**ivanlemeshev [11:01 AM]** 
 Интероперабельность (англ. interoperability — способность к взаимодействию) — это способность продукта или системы, интерфейсы которых полностью открыты, взаимодействовать и функционировать с другими продуктами или системами без каких-либо ограничений доступа и реализации.
 
-kirill.mokevnin [11:01 AM] 
+**kirill.mokevnin [11:01 AM]** 
 интероп в случае языков построенных поверх существующих платформ
 
-kirill.mokevnin [11:01 AM]
+**kirill.mokevnin [11:01 AM]**
 это способность ходить в эти языки из вашего языка
 
-kirill.mokevnin [11:01 AM]
+**kirill.mokevnin [11:01 AM]**
 делать вызовы ява кода из кложи
 
-kirill.mokevnin [11:01 AM]
+**kirill.mokevnin [11:01 AM]**
 и кложаскрипта делать вызов javascript
 
-kirill.mokevnin [11:01 AM]
+**kirill.mokevnin [11:01 AM]**
 так вот все либы понаписаны на javascript
 
-kirill.mokevnin [11:02 AM]
+**kirill.mokevnin [11:02 AM]**
 у вас два варианта либо бесконечный интероп
 
-kirill.mokevnin [11:02 AM]
+**kirill.mokevnin [11:02 AM]**
 а он еще осложняется тем что в clojurescript персистентные структуры данных и вам надо постянно их руг в друга перегонять
 :+1:1  
 
-kirill.mokevnin [11:02 AM]
+**kirill.mokevnin [11:02 AM]**
 если пользуетесь интеропом
 
-kirill.mokevnin [11:02 AM]
+**kirill.mokevnin [11:02 AM]**
 персистентная структура на js довольно навороченная штука (как и везде), там объект с кучей вложнностей
 
-kirill.mokevnin [11:03 AM]
+**kirill.mokevnin [11:03 AM]**
 изучать его наживую невозможно
 
-kirill.mokevnin [11:03 AM]
+**kirill.mokevnin [11:03 AM]**
 типа через console.log
 
-kirill.mokevnin [11:03 AM]
+**kirill.mokevnin [11:03 AM]**
 это приводит к такому эффекту, что react dev tools для clojurescript не работают
 
-kirill.mokevnin [11:03 AM]
+**kirill.mokevnin [11:03 AM]**
 точнее работают, но мега медленно (они пытаются отрисовать персистентную структуру)
 
-kirill.mokevnin [11:03 AM]
+**kirill.mokevnin [11:03 AM]**
 а во вторых вы ее все равно не посмотрите толком
 
-kirill.mokevnin [11:04 AM]
+**kirill.mokevnin [11:04 AM]**
 то есть это раз
 
-kirill.mokevnin [11:04 AM]
+**kirill.mokevnin [11:04 AM]**
 половина тулз становится бесполезной
 
-kirill.mokevnin [11:04 AM]
+**kirill.mokevnin [11:04 AM]**
 второе постоянный интероп с преобразованиями
 
-kirill.mokevnin [11:04 AM]
+**kirill.mokevnin [11:04 AM]**
 js->cljs cljs->js
 
-kirill.mokevnin [11:04 AM]
+**kirill.mokevnin [11:04 AM]**
 это прямо функция
 
-kirill.mokevnin [11:04 AM]
+**kirill.mokevnin [11:04 AM]**
 (js->cljs <тут например дергаем jquery>)
 
-kirill.mokevnin [11:05 AM]
+**kirill.mokevnin [11:05 AM]**
 по идее это решается тем что а) на кложескрипте пишут свои либы
 
-kirill.mokevnin [11:05 AM]
+**kirill.mokevnin [11:05 AM]**
 б) делают обертки
 
-kirill.mokevnin [11:05 AM]
+**kirill.mokevnin [11:05 AM]**
 но
 
-kirill.mokevnin [11:05 AM]
+**kirill.mokevnin [11:05 AM]**
 либы свои не пишут или пишут мало, потому что все уже есть на js и в это вложено человеко года и десятилетия
 
-kirill.mokevnin [11:05 AM]
+**kirill.mokevnin [11:05 AM]**
 придется полностью повторять всю экосистему
 
-kirill.mokevnin [11:05 AM]
+**kirill.mokevnin [11:05 AM]**
 а обертки устаревают и содержат баги
 
-kirill.mokevnin [11:05 AM]
+**kirill.mokevnin [11:05 AM]**
 в общем получается много слоев
 
-kirill.mokevnin [11:06 AM]
+**kirill.mokevnin [11:06 AM]**
 выходит новый реакт а ты сидишь и локти кусаешь
 
-kirill.mokevnin [11:06 AM]
+**kirill.mokevnin [11:06 AM]**
 важно понимать что (кроме персистентных структур данных) эти проблемы не clojurescript/clojure специфичны
 
-kirill.mokevnin [11:06 AM]
+**kirill.mokevnin [11:06 AM]**
 они в принципе специфичны для “язык поверх чужой платформы"
 
-kirill.mokevnin [11:06 AM]
+**kirill.mokevnin [11:06 AM]**
 если бы изначально в браузере был clojurescript, то все было бы отлично
 
-kirill.mokevnin [11:07 AM]
+**kirill.mokevnin [11:07 AM]**
 ну и еще там было множество проблем по мелочи
 
-kirill.mokevnin [11:07 AM]
+**kirill.mokevnin [11:07 AM]**
 сам язык молодой, с отладкой не все хорошо
 
-kirill.mokevnin [11:07 AM]
+**kirill.mokevnin [11:07 AM]**
 макросы вообще отлаживать было невозможно
 
-kirill.mokevnin [11:07 AM]
+**kirill.mokevnin [11:07 AM]**
 тебе просто пишет “ошибка тут"
 
-nop [11:08 AM] 
+**nop [11:08 AM]** 
 Спасибо, за разъяснения!
 
-kirill.mokevnin [11:08 AM] 
+**kirill.mokevnin [11:08 AM]** 
 показывает на начало макроса (edited)
 
-kirill.mokevnin [11:08 AM]
+**kirill.mokevnin [11:08 AM]**
 а там 10 строк в нем
 
-kirill.mokevnin [11:08 AM]
+**kirill.mokevnin [11:08 AM]**
 и ищи
