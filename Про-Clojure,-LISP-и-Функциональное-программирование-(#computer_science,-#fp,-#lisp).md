@@ -9,7 +9,7 @@ clojure - в чем его фишка?
 **shoxel [9:03 AM]**
 в чем он лучший?
 
-**ivanlemeshev [9:53 AM] **
+**ivanlemeshev [9:53 AM]**
 @shoxel:  я думаю это видео должно дать ответы на эти вопросы https://www.youtube.com/watch?v=6nA1OozPcbI
 YouTube
 Elena Mogilnikova
