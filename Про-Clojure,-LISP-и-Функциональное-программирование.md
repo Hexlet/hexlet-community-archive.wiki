@@ -1,4 +1,4 @@
-#computer_science, #fp, #lisp
+\#computer_science, #fp, #lisp
 
 **shoxel [9:03 AM]**
 clojure - в чем его фишка?
