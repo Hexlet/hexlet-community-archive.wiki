@@ -149,13 +149,13 @@ lisp это семейство языков, а не конкретный язы
 **kirill.mokevnin [10:32 AM]**
 это гениальная штука
 
-**azmesmparser [10:40 AM] **
+**azmesmparser [10:40 AM]**
 а что такое персистентные структуры данных? если по простому
 
 **azmesmparser [10:40 AM]**
 это цепочки эти?
 
-**kirill.mokevnin [10:40 AM] **
+**kirill.mokevnin [10:40 AM]**
 нет
 
 **kirill.mokevnin [10:40 AM]**
@@ -179,13 +179,13 @@ lisp это семейство языков, а не конкретный язы
 **kirill.mokevnin [10:41 AM]**
 что будет если у вас список здоровый?
 
-**azmesmparser [10:41 AM] **
+**azmesmparser [10:41 AM]**
 разрастется
 
 **shoxel [10:42 AM]** 
 lazy и в пхп есть
 
-**azmesmparser [10:42 AM] **
+**azmesmparser [10:42 AM]**
 там короче шаринг происходит да? я смотрел то видео про кложу
 
 **andrey_ash [10:42 AM]** 
