@@ -242,73 +242,9 @@ densom [10:18 PM]
 https://github.com/Hexlet/hexlet-slack-archive/wiki/%D0%9F%D1%80%D0%BE-%D0%BE%D1%82%D0%BB%D0%B0%D0%B4%D0%BA%D1%83-%D0%B8-%D0%B2%D0%BD%D0%B8%D0%BC%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C-(%D0%BD%D0%BE%D0%B2%D0%B8%D1%87%D0%BA%D0%B0%D0%BC)
 https://github.com/Hexlet/hexlet-slack-archive/wiki/%D0%A2%D0%B5%D0%BA%D1%81%D1%82%D0%BE%D0%B2%D1%8B%D0%B9-%D0%B2%D0%B5%D0%B1%D0%B8%D0%BD%D0%B0%D1%80-%D0%BF%D1%80%D0%BE-%D0%BE%D1%82%D0%BB%D0%B0%D0%B4%D0%BA%D1%83-%D0%B8-%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5
 
-johnconor [10:55 PM] 
-написал api_controller.rb
 
-johnconor [10:55 PM] 
-added a Plain Text snippet 
-  def play
-    @player = Player.where(number: params[:number]).first
-    @chan = @player.channels.first.link
-    render json: @chan
-  end
-Add Comment
-johnconor [10:56 PM] 
-added a Plain Text snippet: вызов 
-http://localhost:3000/api/play?number=2354
-Add Comment
-johnconor [10:56 PM] 
-все как надо
-
-johnconor [10:57 PM] 
-added a Plain Text snippet: в роуте 
-get 'api/play' => 'api@play'
-Add Comment
-johnconor [10:58 PM] 
-весь вопрос
-
-
------ February 22nd -----
-gordon [1:11 AM] 
-joined #ruby. Also, @saglaraokonova joined.
-
-johnconor [11:35 AM] 
-added a Plain Text snippet: можно ли вообще передать туда переменную? 
-cur_chan = 2
-Channel.where("id > 'cur_chan'").first
-Add Comment
-johnconor [11:42 AM] 
-added a Plain Text snippet: значение в запрос не уходит 
- SELECT  "channels".* FROM "channels" WHERE (id > 'cur_chan')  ORDER BY "channels"."id" ASC LIMIT 1
-Add Comment
-pny [11:52 AM] 
-Channel.where('id > ?', channel_id) (edited)
-
-johnconor [11:59 AM] 
-uploaded an image: так то я гуглю 
-Add Comment
-1  
-
-pny [12:02 PM] 
-added a Ruby snippet 
-User.where('id > ?', 2).count   
-(5.3ms)  SELECT COUNT(*) FROM "users" WHERE (id > 2)
-=> 28
-Add Comment
-pny [12:02 PM] 
-Как то так :simple_smile:
-
-johnconor [12:02 PM] 
-ага, я понял, получилось
-
-[12:02] 
-ты again save me (edited)
-
-pny [12:04 PM] 
-Обращайтесь :simple_smile:
-
-pny [9:58 PM] 
-@kirill.mokevnin: когда ты про errors расскажешь? :simple_smile:
+#pny [9:58 PM] 
+#@kirill.mokevnin: когда ты про errors расскажешь? :simple_smile:
 
 kirill.mokevnin [10:08 PM] 
 через недельку две, пока занят
