@@ -176,20 +176,9 @@ johnconor [3:30 AM]
 pny [11:02 AM] 
 @kirill.mokevnin: я бы послушал :simple_smile: буквально вчера пришлось иметь дело с errors
 
-alexey.krasman [3:03 PM] 
-joined #ruby
-
 johnconor [8:59 PM] 
 как жы цуко все же рендерить этот json
 
-johnconor [9:03 PM] 
-added a Plain Text snippet 
-Нашёл следующие краткие сведения:
-«СЕПУЛЬКИ — важный элемент цивилизации ардритов (см.) с планеты Энтеропия (см.). См. СЕПУЛЬКАРИИ».
-Я последовал этому совету и прочёл:
-«СЕПУЛЬКАРИИ — устройства для сепуления (см.)».
-Я поискал «Сепуление»; там значилось:
-Add Comment Click to expand inline 8 lines
 pny [9:06 PM] 
 render json: @value
 
@@ -248,151 +237,10 @@ http://rusrails.ru/action-controller-overview#rendering-dannyh-xml-i-json
 Rusrails: Обзор Action Controller
 Ruby on Rails руководства, учебники, статьи на русском языке
 
-johnconor [9:23 PM] 
-я  его уже три раза прочитал, это трактат о сепульках
-
-v.kolesnikov [9:26 PM] 
-у тебя проект открытый или по работе?
-
-[9:28] 
-"тестовое" - это надо понимать как открытй? есть репа на гитхабе? лучше один раз увидеть, код не врёт (edited)
-
-[9:29] 
-а логов у тебя нету чтоли ? :grinning:
-
-[9:30] 
-ты же не в пентагон ломишься, а на свою же тачку, свою карл!
-
-[9:31] 
-короче, код есть?
-
-[9:33] 
-так, уже что-то
-
-[9:33] 
-и в чём конкретно вопрос?
-
-v.kolesnikov [9:39 PM] 
-мне всё это нужно знать или может сразу к проблеме?
-
-v.kolesnikov [9:41 PM] 
-uploaded an image: screenshot-localhost 3000 2016-02-21 18-40-59.png 
-Add Comment
-v.kolesnikov [9:41 PM] 
-куда жать?
-
-v.kolesnikov [9:46 PM] 
-так "полегче парень"
-
-[9:46] 
-у тебя есть роут `play_player GET    /players/:id/play(.:format)       players#play`
-
-[9:47] 
-приходит в players#play
-
-[9:47] 
- ```25   def play                                                                                                                                                                                                       
- 26     @player.channels.push Channel.where(:published =>  true).first                                                                                                                                               
- 27     render text: "clannel 1 http://asdfkllllcllldf"                                                                                                                                                              
- 28   end
-```
-
-[9:47] 
-play рендерит текст
-
-[9:47] 
-в чём вопрос?
-
-[9:50] 
-шта?)
-
-[9:50] 
- ``` master server > http http://localhost:3000/players/1/play
-HTTP/1.1 200 OK
-Cache-Control: max-age=0, private, must-revalidate
-Content-Type: application/json; charset=utf-8
-ETag: W/"0b526e7a9d9b71deba5f17678ae06e90"
-Transfer-Encoding: chunked
-X-Content-Type-Options: nosniff
-X-Frame-Options: SAMEORIGIN
-X-Request-Id: 930c73c5-7242-4c03-99cf-f89e2004365f
-X-Runtime: 0.005214
-X-XSS-Protection: 1; mode=block
-
-{
-    "created_at": "2016-02-20T16:21:06.681Z", 
-    "id": 1, 
-    "number": 2354, 
-    "updated_at": "2016-02-20T16:21:06.681Z"
-}
-```
-(edited)
-
-[9:50] 
-а ты его сериализовал?)
-
-[9:51] 
-ты буквально сказал серверу: дай мне плейра сериализованного в json
-
-[9:51] 
-плейера,а не его связи
-
-[9:52] 
-у него связей может быть мильён
-
-[9:55] 
-давай так: что ты хочегь получить в ответ на запрос к players#play?
-
-[9:55] 
-не скачи голопом, конкретизируй вопрос без лишней шелухи
-
-[9:56] 
-| ​*да ничо*​ я от players#play ​*не хочу*​, я ​*хочу*​ получить от серва какой нибудь внятный управляемый (мной) ответ
-
-[9:56] 
-противоречие, не?
-
-[10:01] 
-у тебя изначально вопрос про json был, помнишь? (edited)
-
-[10:03] 
-какое отношение всё вышесказанное ( в последних 10 преложениях) имеет отношение к рендерингу json? ( подсказка: ​*никакого*​)
-
-[10:03] 
-rm -rf zoom
-
-pny [10:10 PM] 
-бгы
-
-johnconor [10:16 PM] 
-added and commented on a Plain Text snippet 
-  def play
-    @chan = @player.channels.first.link
-    render json: @chan
-  
-  end
-1 Comment
-заработало
-
-pny [10:16 PM] 
-собачек можно убрать
-
-johnconor [10:17 PM] 
-у чана можно, у плея нельзя
-
-pny [10:17 PM] 
-а, ну, файндер если через него, тогда да, низя
-
-johnconor [10:17 PM] 
-ага, файндер вынесен
-
 densom [10:18 PM] 
+Почитай, как отлаживать ошибки:
 https://github.com/Hexlet/hexlet-slack-archive/wiki/%D0%9F%D1%80%D0%BE-%D0%BE%D1%82%D0%BB%D0%B0%D0%B4%D0%BA%D1%83-%D0%B8-%D0%B2%D0%BD%D0%B8%D0%BC%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C-(%D0%BD%D0%BE%D0%B2%D0%B8%D1%87%D0%BA%D0%B0%D0%BC)
 https://github.com/Hexlet/hexlet-slack-archive/wiki/%D0%A2%D0%B5%D0%BA%D1%81%D1%82%D0%BE%D0%B2%D1%8B%D0%B9-%D0%B2%D0%B5%D0%B1%D0%B8%D0%BD%D0%B0%D1%80-%D0%BF%D1%80%D0%BE-%D0%BE%D1%82%D0%BB%D0%B0%D0%B4%D0%BA%D1%83-%D0%B8-%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5
- 
-GitHub
-Hexlet/hexlet-slack-archive
-hexlet-slack-archive - Архивы хороших бесед из Слака Хекслета
 
 johnconor [10:55 PM] 
 написал api_controller.rb
