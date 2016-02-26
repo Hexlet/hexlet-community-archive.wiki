@@ -4,11 +4,13 @@ johnconor [2:13 AM]
 
 johnconor [2:13 AM] 
 added a Ruby snippet 
+`
   def create
     @player = Player.create((params[:player]).permit(:number, :channels))
     @player.channels << Channel.where(:published =>  true).first
     if @player.errors.empty?
       redirect_to players_path
+`
 Add Comment Click to expand inline 10 lines
 johnconor [2:14 AM] 
 третья строчка, что неверно?
