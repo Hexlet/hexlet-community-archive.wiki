@@ -1609,7 +1609,7 @@ johnconor [6:19 PM]
 
 ---
 
-# 01.03.2016 Беседа про использование callbacks
+#01.03.2016 Беседа про использование callbacks
 
 v.kolesnikov [3:15 PM] 
 http://jeromedalbert.com/how-dhh-organizes-his-rails-controllers/
