@@ -1538,7 +1538,7 @@ kirill.mokevnin [6:11 PM]
 но это уже другая история
 
 densom [6:17 PM] 
-```  def create 
+```ruby  def create 
 2    @player = Player.create((params[:player]).permit(:number, :channels)) 
 3    @player.channels << Channel.where(:published =>  true).first 
 4    if @player.errors.empty? 
@@ -1625,8 +1625,9 @@ zzet [5:59 PM]
 
 [6:01] 
 и в итоге видишь такое:
-``` POST     /projects/:project_id/project_tasks/:project_task_id/project_task_comments(.:format)         project_task_comments#create
-```
+
+>POST     /projects/:project_id/project_tasks/:project_task_id/project_task_comments(.:format)         >project_task_comments#create
+
 и хочется плакать...
 
 kirill.mokevnin [6:03 PM] 
@@ -1647,7 +1648,6 @@ gordon [6:38 PM]
 
 plugin73 [6:39 PM] 
 @kirill.mokevnin: я уже и забыл, что это не общий стандарт :simple_smile:
-
 
 robot_den [11:56 PM] 
 Всем привет, как лучше организовать отправку уведомлений пользователям когда в базе появляется новая статья ? Тут как то говорили что на коллбеки такое вешать совсем не круто.  Подскажите куда смотреть ?
