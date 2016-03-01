@@ -1538,7 +1538,8 @@ kirill.mokevnin [6:11 PM]
 но это уже другая история
 
 densom [6:17 PM] 
-```ruby  def create 
+```ruby
+def create 
 2    @player = Player.create((params[:player]).permit(:number, :channels)) 
 3    @player.channels << Channel.where(:published =>  true).first 
 4    if @player.errors.empty? 
