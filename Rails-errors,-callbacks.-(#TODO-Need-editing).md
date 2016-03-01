@@ -30,7 +30,8 @@ kirill.mokevnin [2:15 AM]
 johnconor [2:16 AM] 
 плакать это понятно
 
-kirill.mokevnin [2:16 AM] 
+kirill.mokevnin [2:16 AM]
+ 
 тут все не правильно раз уж на то пошло (edited)
 
 начиная от того что permit применяется на объект!
