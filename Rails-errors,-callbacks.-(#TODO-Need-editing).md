@@ -146,23 +146,6 @@ errors это деталь реализации
 [2:27] 
 шоку будет много
 
-johnconor [2:28 AM] 
-ну сниппеты пока хранятся на канале
-
-johnconor [2:31 AM] 
-added a Ruby snippet: если хотите 
-class ChannelsController < ApplicationController
-  before_filter :find_channel,      only: [:show, :edit, :update, :destroy, :uppublish]
-  # before_filter :check_if_admin, only: [:edit, :update, :new, :create, :destroy]
-​
-  def index
-Add Comment Click to expand inline 72 lines
-johnconor [3:10 AM] 
-а все связалось, я по базе посмотрел
-
-johnconor [3:30 AM] 
-я потом дам ссыль на гитхаб, кстати, у меня все получилось (edited)
-
 pny [11:02 AM] 
 @kirill.mokevnin: я бы послушал :simple_smile: буквально вчера пришлось иметь дело с errors
 
@@ -227,193 +210,7 @@ http://rusrails.ru/action-controller-overview#rendering-dannyh-xml-i-json
 Rusrails: Обзор Action Controller
 Ruby on Rails руководства, учебники, статьи на русском языке
 
-densom [10:18 PM] 
-Почитай, как отлаживать ошибки:
-https://github.com/Hexlet/hexlet-slack-archive/wiki/%D0%9F%D1%80%D0%BE-%D0%BE%D1%82%D0%BB%D0%B0%D0%B4%D0%BA%D1%83-%D0%B8-%D0%B2%D0%BD%D0%B8%D0%BC%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C-(%D0%BD%D0%BE%D0%B2%D0%B8%D1%87%D0%BA%D0%B0%D0%BC)
-https://github.com/Hexlet/hexlet-slack-archive/wiki/%D0%A2%D0%B5%D0%BA%D1%81%D1%82%D0%BE%D0%B2%D1%8B%D0%B9-%D0%B2%D0%B5%D0%B1%D0%B8%D0%BD%D0%B0%D1%80-%D0%BF%D1%80%D0%BE-%D0%BE%D1%82%D0%BB%D0%B0%D0%B4%D0%BA%D1%83-%D0%B8-%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5
-
 ---
-
-pny [9:58 PM]
-@kirill.mokevnin: когда ты про errors расскажешь? :simple_smile:
-
-kirill.mokevnin [10:08 PM] 
-через недельку две, пока занят
-
-pny [10:19 PM] 
-океющие
-
-
------ Yesterday February 23rd, 2016 -----
-alexander37137 [1:55 PM] 
-left #ruby
-
-johnconor [4:00 PM] 
-:ruby:
-1  
-
-gbm [7:39 PM] 
-рубаны
-
-[7:40] 
-а ability для api нужно выносить отдельно? Или если разница только в одном экшене можно собрать все в кучу? (edited)
-
-[7:40] 
-Я о cancan
-
-pny [7:50 PM] 
-канканом еще пользуются?
-
-gbm [7:52 PM] 
-канканкан живет
-
-lisovskyvlad [7:53 PM] 
-канкан не нужен
-
-[7:53] 
-он вообще не о том
-
-[7:53] 
-он примерно как `attr_accessible` vs strong params (edited)
-
-kirill.mokevnin [7:55 PM] 
-задал человек вопрос)
-
-gbm [7:55 PM] 
-ну мне надо было делать на канкане
-
-kirill.mokevnin [7:55 PM] 
-да, канкан очень плохо спроектирован, так что присоединяюсь к ребятам :smile:
-
-gbm [7:55 PM] 
-в следующий раз, когда будет возможность попробую pundit, но на первый взгляд мне канкан больше нравится
-
-[7:57] 
-вроде и то и другое решает проблему авторизации
-
-lisovskyvlad [7:57 PM] 
-попробую ответить: в общем случае выносить не надо.
-
-[7:58] 
-так как канкан защищает модели на уровне доступа к ним, он как бы ближе к моделе и контроллер для него это немного дальше
-
-[7:58] 
-поэтому если в апи меняется что-то: либо сделать отдельный экшин, либо по ролям как то разрулить
-
-[7:59] 
-либо передать канкану что-нибудь и там разруливать
-
-[7:59] 
-ясно?)
-
-gbm [8:01 PM] 
-ну сейчас я беру юзера, он либо у меня current_user, либо приходит в токене и для обоих у меня одинаковые права, что в целом верно, это же все такой же пользователь
-
-[8:02] 
-но у меня есть экшн /me например
-
-[8:02] 
-я его засунул в абилити и если у меня например появится какой-то не стандартный экшн, то мне так же его надо будет совать в абилити
-
-pny [8:03 PM] 
-added and commented on a Ruby snippet 
-ActiveRecord::ConnectionTimeoutError: could not obtain a database connection within 5.000 seconds (waited 5.522 seconds)
-​
-Parameters:
-{
-  "args" => "[{\"job_class\"=>\"SomeJob\", \"job_id\"=>\"07ff14c0-ebb4-4ea8-ab63-11154102e629\", \"queue_name\"=>\"default\", \"arguments\"=>[{\"_aj_globalid\"=>\"gid://test/Test/1125\"}], \"locale\"=>\"en\"}]",
-2 Comments Click to expand inline 18 lines
-На продакшене вот такая вот фигня сыпется. У себя воспроизвести не смог.
-
-pny [8:04 PM] 
-Может кто в ловил такое? :simple_smile:
-
-plugin73 [8:04 PM] 
-все ловили такое :simple_smile:
-
-[8:04] 
-коннекты к базе кончились
-
-[8:05] 
-какой вебсервер, сколько воркеров?
-
-gordon [8:05 PM] 
-там же очередь джоб, какой вебсервер
-
-pny [8:05 PM] 
-sidekiq с 25 воркерами (это не про вебсервер, да) (edited)
-
-gordon [8:05 PM] 
-вон, написано же сайдкик
-
-[8:06] 
-вообще, конечно, http://lmgtfy.com/?q=sidekiq+ConnectionTimeoutError&l=1 (17KB)
-
-
-plugin73 [8:07 PM] 
-пул коннектов сколько?
-
-pny [8:08 PM] 
-Который в database.yml? Впервые столкнулся с ошибкой - был 25. В качестве теста выставлял 50 - все равно ошибки появляются.
-
-[8:10] 
-А вообще спасибо, я не совсем то гуглил :disappointed:
-
-gordon [8:12 PM] 
-ну я бы проверил для начала, что там в пуле действительно 50 соединений. Я имею в виду, что это дофига. Во-вторых, раз они уходят, то это не просто так. Каждый коннекшн можно сказать закрепляется за тредом. Если уходит 50 соединений, то значит там 50+ тредов, при ограничении сайдкика в 25
-1  
-
-[8:12] 
-вот тут становится интересно, но уже нужно знать побольше о приложении
-
-pny [8:12 PM] 
-Внутри нет никаких Thread.new :simple_smile:
-
-[8:13] 
-Чуть понятней стало, буду копаться, спасибо!
-
-gordon [8:13 PM] 
-ну там может быть какой-нибудь гем запросто
-
-[8:13] 
-можно еще в базенке посмотреть реально ли столько соединений к ней
-
-pny [8:15 PM] 
-Непонятно почему на моей машине не воспроизводится :disappointed:
-
-gordon [8:16 PM] 
-такие вещи редко воспроизводятся на локально машине (=
-
-[8:16] 
-по крайней мере сходу. Сначала приходится во всем разобраться. Потом уже можно и не воспроизводить, и так понятно)
-
-[8:18] 
-у меня тут конекшны к редису утекали в grape, хотя я все посчитал, должно было хватать. Оказывается при запуске грейп несколько раз делал deep_dup, тем самым открывая новые соединения. Это, правда, локально тоже воспроизводилось, но было достаточно неожиданно
-
-johnconor [9:04 PM] 
-commented on pny's snippet Untitled 
-а как ты у себя воспроизведешь?
-
-pny [9:06 PM] 
-Ну, надеялся что так же как на продакшене, пихну в очередь пару тыщ заданий :simple_smile:
-
-nirs [10:14 PM] 
-joined #ruby. Also, @macoso joined.
-
-
------ Today February 24th, 2016 -----
-macoso [9:03 AM] 
-https://www.crowdcast.io/e/hacksummit-2016
-Crowdcast
-hack.summit() 2016 by Pluralsight - Crowdcast
-hack.summit() is a virtual event where you can learn from the world’s most renowned programming language creators, open-source contributors, and thought leaders.  Our goals are to educate developers w - Watch Hack Summit's recorded Crowdcast - Mon, Feb 22, 2016 4:00 PM UTC (725KB)
-
-
-[9:03] 
-Через 13 часов выступление создателя Ruby on Rails
-
-macoso [9:04 AM] 
-left #ruby
 
 johnconor [5:10 PM] 
 https://hexlet-ru.slack.com/archives/ruby/p1456030975000234
@@ -437,38 +234,13 @@ kirill.mokevnin [5:12 PM]
 да в принципе щас можно
 
 [5:12] 
-@channel: рассказываю страшную правду про errors и валидации в рельсах
-5 6 1 2 7 1 2 2  
-
-[5:12] 
-@endurance: тут есть?
-1  
-
-[5:12] 
-вроде ест
-
-johnconor [5:13 PM] 
-https://github.com/JohnConnor1969/zoom
- 
-GitHub
-JohnConnor1969/zoom
-Contribute to zoom development by creating an account on GitHub.
-
-vetal4eg [5:13 PM] 
-по просьбам трудящихся (-:
-
-johnconor [5:13 PM] 
-или могу сюда сниппетов контроллеров накидать
-
-[5:13] 
-только скажите
+@channel: рассказываю страшную правду про errors и валидации в рельсах  
 
 kirill.mokevnin [5:14 PM] 
 начнемс
 
 [5:14] 
 кто смотрел мое ментальное программирование?
-1 6  
 
 [5:14] 
 это не про изотерику %)
