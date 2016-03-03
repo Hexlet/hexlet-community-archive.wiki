@@ -253,8 +253,7 @@ kirill.mokevnin [5:15 PM]
 
 ivanlemeshev [5:15 PM] 
 https://www.youtube.com/watch?v=EEq1wdM2M2w
-YouTube
-HappyDev
+
 HappyDev'13 - Ментальное программирование (Кирилл Мокевнин) 
   
 andreydruzhinin [5:15 PM] 
@@ -412,7 +411,7 @@ kirill.mokevnin [5:25 PM]
 
 vvalgis [5:25 PM] 
 Рельса и правильная архитектура вещи плохо совместимые, в рельсе паттерны из головы DHH а не как правильно.
-1  
+  
 
 kirill.mokevnin [5:25 PM] 
 если вам надо сбрасывать какое то поведение
@@ -471,7 +470,8 @@ hrom [5:28 PM]
 про ServiceLayer интересно
 
 kirill.mokevnin [5:28 PM] 
-https://www.dropbox.com/s/d59cwz7wfo858ef/Screenshot%202016-02-24%2014.28.30.png?dl=0 сущности в hexlet
+сущности в hexlet
+![app/](stuff/pic-24.02.2016-1.png)
 
 kirill.mokevnin [5:28 PM] 
  shared an image: Screenshot 2016-02-24 14.28.30.png 
