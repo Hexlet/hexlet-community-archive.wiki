@@ -471,7 +471,7 @@ hrom [5:28 PM]
 
 kirill.mokevnin [5:28 PM] 
 сущности в hexlet
-![app/](https://www.dropbox.com/s/d59cwz7wfo858ef/Screenshot%202016-02-24%2014.28.30.png?dl=0)
+https://www.dropbox.com/s/d59cwz7wfo858ef/Screenshot%202016-02-24%2014.28.30.png?dl=0
 
 kirill.mokevnin [5:28 PM] 
  shared an image: Screenshot 2016-02-24 14.28.30.png 
