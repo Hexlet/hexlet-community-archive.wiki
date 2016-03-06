@@ -762,9 +762,8 @@ prepor [1:43 AM]
 
 vgv [1:43 AM] 
 в Java вот такой код легален
-```Apple apple = Class.forName("com.ecwid.Apple").newInstance();
-```
-(edited)
+`Apple apple = Class.forName("com.ecwid.Apple").newInstance();`
+
 
 [1:43] 
 и вот он думает
