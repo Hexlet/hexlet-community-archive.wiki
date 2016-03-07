@@ -473,12 +473,8 @@ kirill.mokevnin [5:28 PM]
 сущности в hexlet
 https://www.dropbox.com/s/d59cwz7wfo858ef/Screenshot%202016-02-24%2014.28.30.png?dl=0
 
-kirill.mokevnin [5:28 PM] 
- shared an image: Screenshot 2016-02-24 14.28.30.png 
-Add Comment
 johnconor [5:28 PM] 
 http://design-pattern.ru/i/service-layer.gif (23KB)
-
 
 lisovskyvlad [5:28 PM] 
 ну во первых это красиво
@@ -489,13 +485,8 @@ pny [5:29 PM]
 kirill.mokevnin [5:29 PM] 
 https://www.dropbox.com/s/3a6t3ud96ywnklu/Screenshot%202016-02-24%2014.29.32.png?dl=0 пример метода из сервисча
 
-kirill.mokevnin [5:29 PM] 
- shared an image: Screenshot 2016-02-24 14.29.32.png 
-Add Comment
 thepry [5:30 PM] 
 >обновили юзера, а там понеслось пол базы обновляться и смс рассылаться
-
-+100500
 
 kirill.mokevnin [5:30 PM] 
 вовзращаемся к нашим баранам, так что правильно в колбеках делать?
@@ -529,14 +520,12 @@ before_save
 
 johnconor [5:32 PM] 
 в контроллере
-2  
 
 andreydruzhinin [5:32 PM] 
 контроллер
 
 thepry [5:33 PM] 
 initialize
-2  
 
 kirill.mokevnin [5:33 PM] 
 заплакал
@@ -591,7 +580,6 @@ pny [5:35 PM]
 
 vadimsergeevich [5:35 PM] 
 будет вызываться при update
-2  
 
 kirill.mokevnin [5:35 PM] 
 ого сколько тут участников)
@@ -638,7 +626,6 @@ kirill.mokevnin [5:38 PM]
 
 [5:38] 
 то есть всем кто разрабатывает, надо знать что пока не вызывал save, объект юзера это нечто не существующее и не правильное
-1  
 
 [5:38] 
 а вот после сейва уже можно пользоваться
@@ -696,11 +683,9 @@ rgordeev [5:42 PM]
 
 [5:42] 
 но это дорого бывает
-1  
 
 kirill.mokevnin [5:43 PM] 
 важно то что проблема во многом из за мутабельных данных
-1  
 
 [5:43] 
 это надо четко понимать
@@ -708,14 +693,6 @@ kirill.mokevnin [5:43 PM]
 [5:43] 
 была бы имутабельная структура, было бы все чики пуки
 
-johnconor [5:43 PM] 
-added a Ruby snippet 
-def _reg
-    unless @player
-      @player = Player.create(number: params[:number])
-      unless Channel.where(:published =>  true).empty?
-        @player.channels << Channel.where(:published =>  true).first
-Add Comment Click to expand inline 11 lines
 kirill.mokevnin [5:43 PM] 
 очень часто полезно смотреть с этой стороны, тогда решение становится явным
 
@@ -760,7 +737,6 @@ kirill.mokevnin [5:43 PM]
 
 [5:46] 
 понятно про это?
-1  
 
 [5:46] 
 вам в before_save не надо париться что кто то не установил last_name
@@ -947,7 +923,6 @@ kirill.mokevnin [5:56 PM]
 
 [5:57] 
 удалял, карл!
-1  
 
 davetoxa [5:57 PM] 
 Commands: Change the state of a system but do not return a value.
@@ -1009,7 +984,6 @@ kirill.mokevnin [6:00 PM]
 
 [6:00] 
 само по себе это уже стреляться можно
-1  
 
 [6:01] 
 как только вы меняете после этого любое значение внутри объекта
@@ -1043,14 +1017,12 @@ obj.valid? - без ифа
 
 [6:02] 
 а его вызывают только ради того, чтобы объект в норму пришел и с ниим дальше работать можно было
-1  
 
 [6:02] 
 потому что в before_validate логика
 
 johnconor [6:02 PM] 
 костылек
-1  
 
 kirill.mokevnin [6:02 PM] 
 это 99% существующих рельсо проектов (больших)
@@ -1068,7 +1040,6 @@ kirill.mokevnin [6:03 PM]
 
 andrey_ash [6:03 PM] 
 а всё ПХП ругают :grinning:
-1  
 
 thepry [6:04 PM] 
 Вызывает `user.group=`
@@ -1281,65 +1252,6 @@ kirill.mokevnin [6:11 PM]
 
 [6:12] 
 но это уже другая история
-
-densom [6:17 PM] 
-```ruby
-def create 
-2    @player = Player.create((params[:player]).permit(:number, :channels)) 
-3    @player.channels << Channel.where(:published =>  true).first 
-4    if @player.errors.empty? 
-5      redirect_to players_path 
-6    else 
-7      render "new" 
-8    end 
-9    # render text: params.inspect 
-10  end 
-```
-
-[6:18] 
-Про проблемы errors помоему не поговорили.
-
-johnconor [6:19 PM] 
-да, pny ловил какие то проблемы с ними
-
-densom [6:19 PM]
-
-> kirill.mokevnin [2:16 AM]
-
-> тут все не правильно раз уж на то пошло(edited)
-
-[2:16] 
-начиная от того что permit применяется на объект!
-
-[2:17] 
-а не на данные из params
-
-[2:17] 
-заканчивая тем что вот так делать ни в коем случае нельзя if errors.empty?
-
-[2:17] 
-а хотя с пермитом все правильно, просто лишние скобки стоят
-
-[2:18] 
-но пермит это в целом не очень, правильно это form models, ну это так к слову
-
-[2:19] 
-я могу про errors в рельсах рассказать как нибудь если будет достаточное количество желающих послушать
-
-[2:19] 
-будут скандалы интриги расследования (edited)
-
-johnconor [6:19 PM] 
-и кирилл говорил что еррорс это часть платформы а не часть логики, я так понял
-
-[6:20] 
-пермит я ставил как заглушку, чтоб не мешался
-
-[6:21] 
-учился на старом туториале с аттр_асссесиблами
-
-[6:22] 
-перекур видимо
 
 ---
 
