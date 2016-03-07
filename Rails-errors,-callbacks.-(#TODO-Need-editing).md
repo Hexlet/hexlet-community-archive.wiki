@@ -1,5 +1,5 @@
 Вначале небольшая предыстория. Основная беседа начинается с [9:58 PM].
-Винзу, добавлена еще одна небольшая, но содержательная беседа.
+Винзу, добавлена еще одна небольшая, но содержательная [беседа](https://github.com/Hexlet/hexlet-slack-archive/wiki/Rails-errors,-callbacks.-(%23TODO-Need-editing)#01032016-%D0%91%D0%B5%D1%81%D0%B5%D0%B4%D0%B0-%D0%BF%D1%80%D0%BE-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-callbacks).
 
 ---
 
@@ -1255,7 +1255,7 @@ kirill.mokevnin [6:11 PM]
 
 ---
 
-#01.03.2016 Беседа про использование callbacks
+###01.03.2016 Беседа про использование callbacks
 
 v.kolesnikov [3:15 PM] 
 http://jeromedalbert.com/how-dhh-organizes-his-rails-controllers/
