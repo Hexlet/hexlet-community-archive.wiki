@@ -1255,7 +1255,7 @@ kirill.mokevnin [6:11 PM]
 
 ---
 
-###01.03.2016 Беседа про использование callbacks
+######01.03.2016 Беседа про использование callbacks
 
 v.kolesnikov [3:15 PM] 
 http://jeromedalbert.com/how-dhh-organizes-his-rails-controllers/
@@ -1264,9 +1264,6 @@ In a recent interview with Full Stack Radio our Lord and Savior DHH™ explains 
 
 kirill.mokevnin [3:17 PM] 
 еще чуть чуть и он дойдет до нашей иерархии контроллеров :wink:
-
-heleg [4:39 PM] 
-joined #ruby
 
 gambala [4:44 PM] 
 @kirill.mokevnin: а как можно посмотреть на вашу?
@@ -1286,7 +1283,7 @@ zzet [5:59 PM]
 [6:01] 
 и в итоге видишь такое:
 
->POST     /projects/:project_id/project_tasks/:project_task_id/project_task_comments(.:format)         >project_task_comments#create
+>POST     /projects/:project_id/project_tasks/:project_task_id/project_task_comments(.:format)         project_task_comments#create
 
 и хочется плакать...
 
