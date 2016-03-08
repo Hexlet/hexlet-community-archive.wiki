@@ -1283,7 +1283,7 @@ zzet [5:59 PM]
 [6:01] 
 и в итоге видишь такое:
 
->POST     /projects/:project_id/project_tasks/:project_task_id/project_task_comments(.:format)         &lt;project_task_comments#create
+>POST     /projects/:project_id/project_tasks/:project_task_id/project_task_comments(.:format)         &nbsp;&rt;&nbsp;project_task_comments#create
 
 и хочется плакать...
 
