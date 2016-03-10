@@ -1,5 +1,6 @@
-Вначале небольшая предыстория. Основная беседа начинается с [9:58 PM].
-Винзу, добавлена еще одна небольшая, но содержательная [беседа](https://github.com/Hexlet/hexlet-slack-archive/wiki/Rails-errors,-callbacks.-(%23TODO-Need-editing)#01032016-%D0%91%D0%B5%D1%81%D0%B5%D0%B4%D0%B0-%D0%BF%D1%80%D0%BE-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-callbacks).
+Вначале небольшая предыстория, основная беседа начинается с [5:10 PM](https://github.com/Hexlet/hexlet-slack-archive/wiki/Rails-errors%2C-callbacks.-%28%23TODO-Need-editing%29/_edit#%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%B0%D1%8F-%D0%B1%D0%B5%D1%81%D0%B5%D0%B4%D0%B0).
+
+upd: Добавлена еще одна небольшая, но содержательная [беседа](https://github.com/Hexlet/hexlet-slack-archive/wiki/Rails-errors,-callbacks.-(%23TODO-Need-editing)#01032016-%D0%91%D0%B5%D1%81%D0%B5%D0%B4%D0%B0-%D0%BF%D1%80%D0%BE-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-callbacks).
 
 ---
 
@@ -211,6 +212,7 @@ Rusrails: Обзор Action Controller
 Ruby on Rails руководства, учебники, статьи на русском языке
 
 ---
+######основная беседа
 
 johnconor [5:10 PM] 
 https://hexlet-ru.slack.com/archives/ruby/p1456030975000234
