@@ -136,15 +136,6 @@ kirill.mokevnin [5:43 PM]
 [5:43] 
 была бы имутабельная структура, было бы все чики пуки
 
-johnconor [5:43 PM] 
-added a Ruby snippet 
-def _reg
-    unless @player
-      @player = Player.create(number: params[:number])
-      unless Channel.where(:published =>  true).empty?
-        @player.channels << Channel.where(:published =>  true).first
-Add Comment Click to expand inline 11 lines
-kirill.mokevnin [5:43 PM] 
 очень часто полезно смотреть с этой стороны, тогда решение становится явным
 
 [5:44] 
@@ -243,9 +234,6 @@ kirill.mokevnin [5:49 PM]
 
 [5:49] 
 будут проблемы или нет?
-
-[5:50] 
-@johnconor: зато все пишут в резюме что владеют ооп :wink:
 
 qelphybox [5:50 PM] 
 проблемы всегда будут
@@ -375,7 +363,6 @@ kirill.mokevnin [5:56 PM]
 
 [5:57] 
 удалял, карл!
-2  
 
 davetoxa [5:57 PM] 
 Commands: Change the state of a system but do not return a value.
@@ -496,7 +483,6 @@ kirill.mokevnin [6:03 PM]
 
 andrey_ash [6:03 PM] 
 а всё ПХП ругают :grinning:
-2  
 
 thepry [6:04 PM] 
 Вызывает `user.group=`
@@ -572,12 +558,6 @@ kirill.mokevnin [6:06 PM]
 
 [6:06] 
 такого нет в data mapper реализациях
-
-robot_den [6:06 PM] 
-Эта беседа будет в архиве?
-
-kirill.mokevnin [6:06 PM] 
-если кто добавит то да
 
 johnconor [6:06 PM] 
 ну это ж грязно, самому передавать айди груп
@@ -710,61 +690,10 @@ kirill.mokevnin [6:11 PM]
 [6:12] 
 но это уже другая история
 
-densom [6:17 PM] 
-```  def create 
-2    @player = Player.create((params[:player]).permit(:number, :channels)) 
-3    @player.channels << Channel.where(:published =>  true).first 
-4    if @player.errors.empty? 
-5      redirect_to players_path 
-6    else 
-7      render "new" 
-8    end 
-9    # render text: params.inspect 
-10  end 
-```
+===
 
-[6:18] 
-Про проблемы errors помоему не поговорили.
-
-johnconor [6:19 PM] 
-да, pny ловил какие то проблемы с ними
-
-densom [6:19 PM] 
-> kirill.mokevnin [2:16 AM]
-тут все не правильно раз уж на то пошло(edited)
-
-[2:16] 
-начиная от того что permit применяется на объект!
-
-[2:17] 
-а не на данные из params
-
-[2:17] 
-заканчивая тем что вот так делать ни в коем случае нельзя if errors.empty?
-
-[2:17] 
-а хотя с пермитом все правильно, просто лишние скобки стоят
-
-[2:18] 
-но пермит это в целом не очень, правильно это form models, ну это так к слову
-
-[2:19] 
-я могу про errors в рельсах рассказать как нибудь если будет достаточное количество желающих послушать
-
-[2:19] 
-будут скандалы интриги расследования (edited)
-
-johnconor [6:19 PM] 
-и кирилл говорил что еррорс это часть платформы а не часть логики, я так понял
-
-[6:20] 
-пермит я ставил как заглушку, чтоб не мешался
-
-[6:21] 
-учился на старом туториале с аттр_асссесиблами
-
-[6:22] 
-перекур видимо
+###TODO 
+###узнать, не пересекаяется ли следующая часть с предыдущей статьей.
 
 gordon [6:25 PM] 
 я вот с этим сейчас играюсь для моделей https://github.com/dryrb/dry-types Если еще подопиливают, то вообще огонь будет
