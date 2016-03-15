@@ -690,17 +690,16 @@ kirill.mokevnin [6:11 PM]
 [6:12] 
 но это уже другая история
 
+
 ===
 
-###TODO 
-###узнать, не пересекаяется ли следующая часть с предыдущей статьей.
 
 gordon [6:25 PM] 
-я вот с этим сейчас играюсь для моделей https://github.com/dryrb/dry-types Если еще подопиливают, то вообще огонь будет
- 
-GitHub
-dryrb/dry-types
-dry-types - Simple type system for Ruby with support for coercions and constraints
+я вот с этим сейчас играюсь для моделей https://github.com/dryrb/dry-types
+
+__dry-types - Simple type system for Ruby with support for coercions and constraints__
+
+Если еще подопиливают, то вообще огонь будет
 
 kirill.mokevnin [6:27 PM] 
 солник крутой
