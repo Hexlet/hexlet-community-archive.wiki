@@ -697,7 +697,7 @@ kirill.mokevnin [6:11 PM]
 gordon [6:25 PM] 
 я вот с этим сейчас играюсь для моделей https://github.com/dryrb/dry-types
 
-__dry-types - Simple type system for Ruby with support for coercions and constraints__
+_dry-types - Simple type system for Ruby with support for coercions and constraints_
 
 Если еще подопиливают, то вообще огонь будет
 
@@ -716,9 +716,7 @@ kirill.mokevnin [6:27 PM]
 [6:28] 
 всем рекомендую посмотреть rom-rb его, а так же все в этой команде https://github.com/dryrb
  
-GitHub
-dryrb
-GitHub is where people build software. More than 12 million people use GitHub to discover, fork, and contribute to over 31 million projects.
+_GitHub is where people build software. More than 12 million people use GitHub to discover, fork, and contribute to over 31 million projects._
 
 [6:29] 
 есть надежда что они таки сделают все правильно, и контейнеры там есть и валидации правильные
@@ -750,37 +748,6 @@ kirill.mokevnin [6:32 PM]
 [6:36] 
 и есть еще кучка тем, но они не рельсоспецифичные, будем на вебинарах делать
 
-endurance [6:37 PM] 
-Не многовато ли, или это "плановые"
-
-johnconor [6:37 PM] 
-вот деплой, я начал изучать руби по туториалам, препятствий не нашел, решил изучить руби не с начала а с конца, деплой в продакшн под хайлоад - и тупо сел в этой теме
-
-[6:38] 
-пока с докером даже не брался еще разбираться
-
-[6:39] 
-думаю щаз на работу устроиться чтобы с голоду не дохнуть и можно освоить тему
-
-[6:40] 
-ограбил жену на предмет денег, накупил еды, наелся и написал тестовое
-1  
-
-[6:41] 
-а так еды нет чтобы все освоить
-
-[6:41] 
-голодным не получается, голова просто не фокусируется
-
-lisovskyvlad [6:41 PM] 
-бедняга
-
-endurance [6:42 PM] 
-Сходи на собеседование - хотябы чаю нальют :thinking_face:
-
-johnconor [6:43 PM] 
-без резюме чаю не наливают
-
 kirillov [6:47 PM] 
 Про ROM - Да, он наконец-то релизнулся и его уже даже можно использовать. Документация хормает и очень сильно - то что было написано 2 меясяца назад либо не работает, либо работает по-другому. Разработчики активно отписываются в чате что скоро-скоро будет документация
 
@@ -794,9 +761,6 @@ kirillov [6:47 PM]
 lisovskyvlad [6:57 PM] 
 что в голове у этого парня?) https://habrahabr.ru/company/hexlet/blog/271117/#comment_8657459
  
-Забейте на ORM
-Привет, Хабр! Мы в Хекслете учим людей программировать, но стараемся хитрить: например, под видом простого, на первый взгляд, курса по PHP, рассказываем людям...
-
 gordon [6:58 PM] 
 не читайте каменты на хабре
 
@@ -818,38 +782,23 @@ johnconor [7:05 PM]
 kirillov [7:10 PM] 
 в дополнение про ROM - очень и очень рекомендую посмотреть в сторону
 https://github.com/dryrb
+
 ROM переписали с использованием этих библиотек
+
 Для любителей экзотики вот еще
 https://github.com/solnic/rodakase
 можно посмотреть сразу в сторону компонентов
 https://github.com/solnic/rodakase#tools
  
-GitHub
+_GitHub
 solnic/rodakase
-rodakase - Lightweight web application stack on top of Roda
+rodakase - Lightweight web application stack on top of Roda_
 
 vvalgis [7:24 PM] 
 Да dry-validation прикольный, но немного низкоуровневый, и вот куда его пихать в рамках такой архитектуры не понятно. Можно конечно свой граблесипед писать, но вот рельсы то они и выехали за счет того что есть четкий пример как делать, а не набор классных, но разрозненных библиотек. На мой взгляд, недостаточно внимания уделяют «маркетингу» ребята, по этому сложно эти правильные идеи продвигать.
 
 moofkit [7:25 PM] 
 подскажите как генерится schema.rb? где это можно глянуть в исходниках (edited)
-
-johnconor [7:31 PM] 
-командой rake db:migrate?
-
-johnconor [7:34 PM] 
-added and commented on a Ruby snippet 
-# encoding: UTF-8
-# This file is auto-generated from the current state of the database. Instead
-# of editing this file, please use the migrations feature of Active Record to
-# incrementally modify your database, and then regenerate this schema definition.
-#
-1 Comment Click to expand inline 44 lines
-вот это все?
-
-moofkit [7:35 PM] 
-ага. где дамп делается я нашел. https://github.com/rails/rails/blob/d666a5a5cfd4692cb8ff3914d7ff0e3885c7eb5c/activerecord/lib/active_record/schema_dumper.rb
-но вот вопрос: при миграции используется тоже самое? (edited)
 
 gordon [7:47 PM] 
 блин, я почитал каменты на хабре, за что вы это со мной сделали ((
@@ -869,30 +818,8 @@ gordon [7:51 PM]
 endurance [7:54 PM] 
 Почитал комментарии на хабре - check (edited)
 
-johnconor [8:08 PM] 
-основная беда программистов - полная безграмотность в деле понимания что такое человек и как с ним обращаться
-
-[8:09] 
-незнание многих вещей, скажем "ошибка выжившего" и прочие
-
-[8:09] 
-у всех уверенность что их путь развития и познания самый правильный
-
-[8:12] 
-каждый пытатся внести "правки" в другого
-
 moofkit [8:12 PM] 
 @gordon: помогло, спасибо) да использует тоже самое https://github.com/rails/rails/blob/d666a5a5cfd4692cb8ff3914d7ff0e3885c7eb5c/activerecord/lib/active_record/railties/databases.rake#L63 (edited)
-
-johnconor [8:20 PM] 
-added a Plain Text snippet 
-помимо программирования есть еще целый мир
-скажем можно пойти обучаться на гештальт-терапевта
-доучиться до второй ступени и получить очень много
-отсутствующих человеческих навыков
-Add Comment Click to expand inline 12 lines
-dstarcev [8:24 PM] 
-Сперва надо подумать: а выгодно ли мне отвечать "на тот вопрос который задали". И выгодно ли это вопрошающему. Но это в рендом
 
 pny [9:00 PM] 
 уф, прочитал все что было. 
@@ -903,7 +830,9 @@ pny [9:00 PM]
 Типа UserCreationService который создаст действительно то что требуется?
 
 Помимо этого, не совсем понял как быть с различного рода джобами. Херня, конечно, что при сохранении инстанса в очередь набиваются различного рода АПИ, просто потому что что-то сохранилось.
+
 В #create опять появляются CreateService которые все сами вызывают?
+
 А при #update опять уже UpdateService которые уже проверяют, например, изменились ли некие поля и в зависимости от этого зовут ActiveJob? (edited)
 
 pny [9:07 PM] 
@@ -945,9 +874,9 @@ kirill.mokevnin [9:19 PM]
 [9:20] 
 https://github.com/mokevnin/railsify :wink:
  
-GitHub
+_GitHub
 mokevnin/railsify
-railsify - rails best practices
+railsify - rails best practices_
 
 [9:20] 
 устарел немного правда, я думаю когда нибудь доведу его
