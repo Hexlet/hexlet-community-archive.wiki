@@ -895,8 +895,8 @@ pny [9:42 PM]
 johnconor [9:44 PM] 
 иш ты
 
+---
 
------ Yesterday February 25th, 2016 -----
 kirill.mokevnin [12:25 AM] 
 Тут еще вторая проблема рельс присовокупилась
 
