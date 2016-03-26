@@ -1,11 +1,8 @@
+[Добавка про формы] (https://github.com/Hexlet/hexlet-slack-archive/wiki/%D0%91%D0%B5%D1%81%D0%B5%D0%B4%D0%B0-%D0%BF%D1%80%D0%BE-ActiveRecord-%28-%23TODO%3A-%D0%BD%D1%83%D0%B6%D0%BD%D0%BE-%D1%80%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C-%29/_edit#update-1)
+
+---
 
 kirill.mokevnin [5:34 PM] 
-но тут тоже есть моменты
-
-[5:34] 
-да, щас к этому приде
-
-[5:34] 
 короче before_save
 
 [5:34] 
@@ -896,6 +893,7 @@ johnconor [9:44 PM]
 иш ты
 
 ---
+####update 1:
 
 kirill.mokevnin [12:25 AM] 
 Тут еще вторая проблема рельс присовокупилась
@@ -917,9 +915,7 @@ reform не эту проблему решает?
 
 [12:43] 
 https://github.com/apotonick/reform
- 
-GitHub
-apotonick/reform
+
 reform - Form objects decoupled from models.
 
 pny [12:47 AM] 
@@ -930,9 +926,11 @@ kirill.mokevnin [12:59 AM]
 
 moofkit [12:59 AM] 
 да, кстати, про формы я бы послушал как кто решает. я видел несколько реализаций этого патерна в рельсах.
+
 1. Это гемы типа reform.
 2. Наследование от основной модели и включения нужных валидаций и тд `class UserForm < User`
 3. PORO объекты.
+
 у каждого свои плюсы и минусы
 
 kirill.mokevnin [1:00 AM] 
@@ -1040,14 +1038,61 @@ kirill.mokevnin [1:11 AM]
 moofkit [1:11 AM] 
 да
 
-kirill.mokevnin [1:12 AM] 
-added a Ruby snippet: ApplicationType 
+kirill.mokevnin [1:12 AM]
+```
 module ApplicationType
   extend ActiveSupport::Concern
 ​
   module ClassMethods
     def model_name
-Add Comment Click to expand inline 51 lines
+      superclass.model_name
+    end
+​
+    def name
+      superclass.name
+    end
+​
+    def permit(*args)
+      @_args = args
+    end
+​
+    def progress(*args)
+      @_progress_args = args
+    end
+​
+    def _progress_args
+      @_progress_args
+    end
+​
+    def _args
+      @_args
+    end
+  end
+​
+  def assign_attributes(attrs = {}, options = {})
+    raise ArgumentError, "expected hash" if attrs.nil?
+    if attrs.respond_to? :permit
+      permitted_attrs = attrs.send :permit, self.class._args
+      super(permitted_attrs)
+    else
+      super(attrs)
+    end
+  end
+​
+  def total_fields
+    attributes.select { |name, val| self.class._progress_args.include?(name.to_sym) }
+  end
+​
+  def completed_fields
+    total_fields.select{ |key, val| val.present? }
+  end
+​
+  def progress
+    (completed_fields.count / total_fields.count.to_f * 100).to_i
+  end
+end
+```
+
 kirill.mokevnin [1:13 AM] 
 как видите там несколько хаков
 
@@ -1063,12 +1108,9 @@ kirill.mokevnin [1:13 AM]
 [1:15] 
 https://www.dropbox.com/s/ri2q2pfar9fk39g/Screenshot%202016-02-24%2022.15.05.png?dl=0 и вот кастомный билдер
 
-kirill.mokevnin [1:15 AM] 
- shared an image: Screenshot 2016-02-24 22.15.05.png 
-Add Comment
 pny [1:16 AM] 
 айяйяй! 
-"\" не для строк! :grin: (edited)
+"\" не для строк! :grin:
 
 moofkit [1:17 AM] 
 ух ты. все сохранил себе. будем разбираться. огромное спасибо!
