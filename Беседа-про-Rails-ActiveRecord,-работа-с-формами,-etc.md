@@ -1163,33 +1163,19 @@ yel1owstone [12:19 PM]
 we-st0r [1:31 PM] 
 joined #ruby
 
-kirillov [4:58 PM] 
-Друзья, друзья…. Те кто был на Railsclub и все сопереживающие.
-Мы поставили перед собой цель в этом году пригласить на конфу самого Дэвида Хэнсона (DHH)
-Но не просто пригласить - а сделать клевое видео
-http://railsclub.ru/dhh.html
-Вот это приглашение!
-https://twitter.com/railsclub_ru/status/702803853872373761
-Сможем вместе его уговорить?
-RailsClub.ru
-DHH, welcome to Moscow!
-RailsClub 2016, this fall, Moscow. (328KB)
-
-Rails Club @railsclub_ru
-Сan't wait to see you at #railsclub @dhh! Just check this video http://railsclub.ru/dhh.html
-Yesterday at 4:34 PM
-(edited)
-5 3  
-
 ivanlemeshev [5:04 PM] 
 отличное приглашение )
 
 moofkit [6:11 PM] 
-спрошу ка тут. вопрос общий но в рамках рельсы. допустим мы добавляем некий флаг true/false к объекту модели. и на основе этого флага принимаем какое то важное решение (виновен или нет!). но дело в том что этот флаг имеет смысл только для новых объектов, т.к. данные на основе которых принимается решение для этого поля появились вместе с ним.
-я вижу два выхода: 
+спрошу ка тут. вопрос общий но в рамках рельсы.
+
+допустим мы добавляем некий флаг true/false к объекту модели. и на основе этого флага принимаем какое то важное решение (виновен или нет!). но дело в том что этот флаг имеет смысл только для новых объектов, т.к. данные на основе которых принимается решение для этого поля появились вместе с ним.
+я вижу два выхода:
+ 
 1. проверять на время когда создан объект.
 2. проверять что значение именно true или false а не nil
-оба варианта мне не нравятся. первый костыльный, второй потому что у нас состояния по сути 3. но одно из них не явное nil.
+оба варианта мне не нравятся. первый костыльный, второй потому что у нас состояния по сути
+3. но одно из них не явное nil.
 подскажите как правильно поступить в этой ситуации
 
 pny [6:12 PM] 
@@ -1231,10 +1217,6 @@ pny [6:14 PM]
 aelaa [6:15 PM] 
 https://github.com/Hexlet/hexlet-slack-archive/wiki/%D0%9F%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D1%8B-%D0%B4%D0%B5%D1%84%D0%BE%D0%BB%D1%82%D0%BD%D1%8B%D1%85-%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D0%B9-%D0%B2-%D0%91%D0%94
  
-GitHub
-Hexlet/hexlet-slack-archive
-hexlet-slack-archive - Архивы хороших бесед из Слака Хекслета
-
 pny [6:16 PM] 
 Спасибо!
 
@@ -1483,8 +1465,6 @@ pny [6:50 PM]
 [6:50] 
 https://github.com/pluginaweek/state_machine
  
-GitHub
-pluginaweek/state_machine
 state_machine - Adds support for creating state machines for attributes on any Ruby class
 
 johnconor [6:51 PM] 
@@ -1511,8 +1491,6 @@ kirill.mokevnin [7:04 PM]
 [7:04] 
 https://github.com/state-machines/state_machines
  
-GitHub
-state-machines/state_machines
 state_machines - Adds support for creating state machines for attributes on any Ruby class
 
 pny [7:14 PM] 
@@ -1691,24 +1669,6 @@ kirill.mokevnin [7:38 PM]
 
 [7:38] 
 select * from users, companies
-
-olegbalbekov [7:38 PM] 
-https://twitter.com/railsclub_ru/status/702803853872373761
-Rails Club @railsclub_ru
-Сan't wait to see you at #railsclub @dhh! Just check this video http://railsclub.ru/dhh.html
-Yesterday at 4:34 PM
-
-[7:38] 
-пацаны, вы знаете, что делать
-
-[7:38] 
-ретвитььььььь
-
-plugin73 [7:38 PM] 
-было уже тут))
-
-olegbalbekov [7:38 PM] 
-(простите за спам, больше не буду)
 
 rgordeev [7:39 PM] 
 конечно не влияет, можно хоть ужа с ехом соединять ))
