@@ -1,5 +1,7 @@
 [про формы] (https://github.com/Hexlet/hexlet-slack-archive/wiki/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%81-Rails-ActiveRecord,-%D1%84%D0%BE%D1%80%D0%BC%D1%8B#update-1)
 
+[видео по теме с hangout.rb.ru/models&persistance] (http://www.youtube.com/watch?v=QNnewJ-lzdc)
+
 ---
 
 kirill.mokevnin [5:34 PM] 
