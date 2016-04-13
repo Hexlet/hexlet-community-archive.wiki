@@ -1,35 +1,16 @@
 
-kirill.mokevnin [5:54 PM] 
+Описание Hexlet Workshop #1
 https://gist.github.com/mokevnin/1148dc09d4bcfa20fbc5177f09e8ca1f
 
-[5:54] 
+--
+
+kirill.mokevnin [5:54] 
 Как проходит
 
 Общий митинг на котором разбираются задания.
 Кодинг, обсуждения (в #hexlet-workshops slack-ru.hexlet.io), ревью.
 Разбор.
 
-i_rastypain [6:02 PM] 
-для тех, кто любит автокомплит, кто только установил docker: https://github.com/docker/docker/blob/master/contrib/completion/bash/docker
-1  
-
-[6:02] 
-это для bash
-
-eye [6:24 PM] 
-ммм.. разве из коробки не работает автокомплит?
-
-i_rastypain [6:27 PM] 
-неа
-
-[6:27] 
-так же, как и у гита
-
-vvalgis [6:28 PM] 
-left #hexlet-workshops
-
-capatillo [6:31 PM] 
-для zsh есть oh-my-zsh где автокомплит есть для гита, докера и много другого https://github.com/robbyrussell/oh-my-zsh
 
 egor_miasnikov [6:33 PM] 
 А как воркшоп будет проходить?
@@ -37,17 +18,9 @@ egor_miasnikov [6:33 PM]
 sashashakun [6:35 PM] 
 В субботу в 10 утра по мск, в течении 4 часов, Находите пару, выбираете ответственного, он получает доступ к гуглодоку, записывает вас и отмечает там прогресс. Детали по ссылке в шапке канала
 
-eye [6:43 PM] 
-просьба продублировать ссылку на таблицу в ридми к воркшопу
-
-bedman [6:46 PM] 
-drive.google.com недавние документы
-
 jougene [6:53 PM] 
 @kirill.mokevnin: https://gist.github.com/jougene/d3dc1f1db656bc239d8c93314c2c2d88 пойдет такая?
 
-brownmoose3q [7:06 PM] 
-joined #hexlet-workshops. Also, @rende11 joined.
 
 kirill.mokevnin [7:29 PM] 
 ого вы где такую нарыли?
@@ -119,9 +92,6 @@ greencode [8:12 PM]
 >для 10 тки говорят не нужна)
 это обновление вроде еще не вышло, пока только презентовали
 
-krigar1184 [8:27 PM] 
-Народ, есть ещё кто свободный?
-
 jougene [8:49 PM] 
 а правильно ли будет настраивать ес линтер на хост машине?
 
@@ -134,17 +104,9 @@ someone [8:55 PM]
 [8:55] 
 .eslintrc все равно лежит рядом с исходниками
 
-landstage [8:59 PM] 
-joined #hexlet-workshops
-
 landstage [9:09 PM] 
 Обязательно знать TDD, или иметь общее представлание о методологии
 
-[9:10] 
-Есть ещё свободные?
-
-twilingway [9:16 PM] 
-нафлудили и когда все перечитывать? Было что важное интеерсное за день?
 
 ryspek [9:31 PM] 
 никто с такой ошибкой после команды docker run -it hexlet/hexlet-base /bin/bash не сталкивался? "Cannot connect to the Docker daemon. Is the docker daemon running on this host?"
@@ -182,17 +144,8 @@ ryspek [9:49 PM]
 i_rastypain [9:49 PM] 
 отлично
 
-krigar1184 [9:50 PM] 
-@landstage свободные есть
-
 godod [10:28 PM] 
 А специально Supervisor (установлен докер и сделан pull с hexlet'a) запускается от рут прав? Скажите пожалуйста, почему именно так, а не без рута?
-
-moofkit [10:37 PM] 
-Мой напарник новичок не сможет принять участие. Так что я тоже ищу товарища
-
-sashashakun [10:37 PM] 
-Отпиши в доке, чтоли)
 
 moofkit [10:38 PM] 
 Как только найду, то просто поменяю) (edited)
@@ -251,24 +204,8 @@ jougene [11:29 PM]
 kirill.mokevnin [11:31 PM] 
 больше ничего
 
-[11:32] 
-так вспомнил, есть еще кое что
-
-[11:32] 
-завтра будет слаконар про супервизоры
-
-[11:32] 
-вам надо всем мастхев его послушать и разобрать
-
 [11:33] 
 https://github.com/Hexlet/example_exercise можно попробовать разобраться
-
-sashashakun [11:34 PM] 
-Сохраните плиз, меня не будет:disappointed:
-
-strelov1 [11:50 PM] 
-joined #hexlet-workshops
-
 
 ----- Yesterday April 1st, 2016 -----
 nazyrovrh [12:08 AM] 
