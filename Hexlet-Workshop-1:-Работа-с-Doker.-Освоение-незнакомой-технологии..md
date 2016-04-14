@@ -207,41 +207,11 @@ kirill.mokevnin [11:31 PM]
 [11:33] 
 https://github.com/Hexlet/example_exercise можно попробовать разобраться
 
------ Yesterday April 1st, 2016 -----
 nazyrovrh [12:08 AM] 
 docer завел, floobits через atom настроил, ищу fst(_,я)
 
-sashashakun [12:18 AM] 
-У кого нет пары, отписывайтесь например в комментах к гисту
-
-[12:19] 
-Так быстрее найти, помоему)
-
-[12:19] 
-а то чатик быстро улетает
-
-gnev [12:28 AM] 
-joined #hexlet-workshops
-
 elina.lil [12:29 AM] 
 все настроено
-
-freepad [12:39 AM] 
-@kirill.mokevnin: во скок будет слаконар?
-
-kirill.mokevnin [12:39 AM] 
-в районе пяти
-
-[12:39] 
-рахим завтра объявит с утра
-
-brokoli [1:34 AM] 
-joined #hexlet-workshops
-
-twilingway [1:45 AM] 
-http://i.shotnes.com/a/31/oofmkgwt.2ig_56fd7e2531e90.png (115KB)
-fatwebdev [1:52 AM] 
-ex
 
 connacte [2:39 AM] 
 Где вы раньше были с example exercise (
@@ -407,9 +377,6 @@ jougene [2:58 AM]
 
 [2:59] 
 или рано еще понимать, и подождать субботы
-
-sashashakun [2:59 AM] 
-читер:simple_smile:
 
 connacte [2:59 AM] 
 чем больше, тем лучше )
