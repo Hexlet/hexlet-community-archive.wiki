@@ -2,6 +2,8 @@
 Описание Hexlet Workshop #1
 https://gist.github.com/mokevnin/1148dc09d4bcfa20fbc5177f09e8ca1f
 
+Вначале идут общие разговоры о подготовке окружения (возможно это читать не очень интересно), дальше начинается [сам воркшоп](https://github.com/Hexlet/hexlet-slack-archive/wiki/Hexlet-Workshop-1%3A-%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%81-Doker.-%D0%9E%D1%81%D0%B2%D0%BE%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B5%D0%B7%D0%BD%D0%B0%D0%BA%D0%BE%D0%BC%D0%BE%D0%B9-%D1%82%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B8./_edit#%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D0%BE-%D0%B2%D0%BE%D1%80%D0%BA%D1%88%D0%BE%D0%BF%D0%B0)
+
 --
 
 kirill.mokevnin [5:54] 
@@ -2278,7 +2280,9 @@ ortex [4:05 AM]
 неа
 
 eye [4:06 AM] 
-```  1) rows should be updated:
+
+```
+     1) rows should be updated:
      error: the database system is starting up
       at Connection.parseE (/usr/local/lib/node_modules/pg-promise/node_modules/pg/lib/connection.js:539:11)
       at Connection.parseMessage (/usr/local/lib/node_modules/pg-promise/node_modules/pg/lib/connection.js:366:17)
@@ -2287,6 +2291,7 @@ eye [4:06 AM]
       at Socket.Readable.push (_stream_readable.js:111:10)
       at Pipe.onread (net.js:531:20)
 ```
+
 у меня так ругалось. я потаращился, потупил минут 5. Повторил make test - отработало
 
 ortex [4:07 AM] 
@@ -2756,6 +2761,10 @@ brownmoose3q [12:51 PM]
 
 versusbassz [12:54 PM] 
 @kirill.mokevnin: можно реализовывать задачи из codebattle? (edited)
+
+--
+
+## начало воркшопа
 
 kirill.mokevnin [12:54 PM] 
 @channel Начинаем! гоу гоу. Выше я описал как работать через тесты.
