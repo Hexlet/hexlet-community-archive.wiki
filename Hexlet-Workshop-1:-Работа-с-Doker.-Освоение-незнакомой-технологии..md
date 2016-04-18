@@ -525,9 +525,6 @@ jougene [3:10 AM]
 [3:10] 
 говорит const зарезервировано
 
-jougene [3:11 AM] 
-uploaded an image: Снимок экрана от 2016-04-01 00:10:49.png 
-Add Comment
 sashashakun [3:11 AM] 
 Нене, скорее const = ( height...
 
@@ -636,13 +633,6 @@ https://docs.google.com/spreadsheets/d/1vV6wnFWjLITit2_XIl-qRMInp95KrtuIWEn3P_PG
 moofkit [12:58 PM] 
 Repository (courseslug_<name>_challenge) name это название стека?
 
-k1s [1:45 PM] 
-господа, я сливаюсь, найдите пжста пару @agaspher – он славный малый(наверное)
-
-sora [1:52 PM] 
-Давай, до свидания! :guardsman:
-2  
-
 mifreal [1:58 PM] 
 Кто ещё без пары и готов настроить всё, что нужно?
 
@@ -663,7 +653,6 @@ kirill.mokevnin [3:10 PM]
 
 [3:11] 
 http://github.com/hexlet/hexlet-exercise-kit вот вам еще небольшой наброс
-1  
 
 twilingway [3:24 PM] 
 какие версии php postgres mysql под UBUNTU 14/04 для воркшопа? (edited)
@@ -695,9 +684,6 @@ kirill.mokevnin [3:48 PM]
 [3:48] 
 как она устроена
 
-alen [3:49 PM] 
-joined #hexlet-workshops
-
 jougene [4:02 PM] 
 `(courseslug_<name>_challenge)` в этой строчке name - это название курса, к которому будем делать challenge?
 
@@ -705,24 +691,13 @@ bedman [4:03 PM]
 вообще судя по всему  да
 
 [4:03] 
-но тогда может `(courseslug_<courseslug>_challenge)` (edited)
+но тогда может `(courseslug_<courseslug>_challenge)`
 
 [4:05] 
-я воспринял ее как `(<courseslug>_<name>_challenge)` и думаю ошибся) (edited)
+я воспринял ее как `(<courseslug>_<name>_challenge)` и думаю ошибся)
 
-aleks [4:24 PM] 
-комрадс, нужно ли вписываться в гуглдок?
-
-[4:24] 
-и как это сделать, если да?
 
 kirill.mokevnin [4:25 PM] 
-мне емейл нужен
-
-[4:25] 
-добавлю
-
-[4:25] 
 имя может быть таким например: php_basics_add_digits_challenge
 
 [4:25] 
@@ -745,11 +720,6 @@ kirill.mokevnin [4:51 PM]
 
 aleks [4:54 PM] 
 спасибо
-
-kritik94 [4:57 PM] 
-всем привет, ищу пару. О себе:
-21 год, новичок
-языки: ruby (предпочтительнее), php или возможно js.
 
 kirill.mokevnin [4:58 PM] 
 @channel Давайте соберем те пары которые еще не собраны прямо сейчас. Кто в поиске?
@@ -832,16 +802,11 @@ php соответственно hexlet/hexlet-php
 [5:05] 
 @nitive следи тогда за эфиром, кто-нибудь обязательно напишет
 
-densom [5:05 PM] 
-я пасс, на этот воркаут. у меня работа.
-1  
-
 kirill.mokevnin [5:05 PM] 
 тем более часть людей отваливается в процессе
 
 maximtop [5:05 PM] 
 те кто делает java - "hexlet/hexlet-java"? (edited)
-1  
 
 kirill.mokevnin [5:05 PM] 
 ага
