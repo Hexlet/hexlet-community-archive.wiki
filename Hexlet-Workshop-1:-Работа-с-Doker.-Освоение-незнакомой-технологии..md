@@ -847,12 +847,6 @@ kirill.mokevnin [5:07 PM]
 openlibser [5:07 PM] 
 @kirill.mokevnin: но в реальности рут использовать будет нельзя? Ну всмысле накатить софт ансиблом нельзя будет?
 
-v.kolesnikov [5:07 PM] 
-re.vkolesnikov@gmail.com
-
-nitive [5:07 PM] 
-nitive@icloud.com
-
 kirill.mokevnin [5:08 PM] 
 вася был первый
 
@@ -865,14 +859,8 @@ v.kolesnikov [5:08 PM]
 [5:09] 
 @kirill.mokevnin: а куда добавляешь? сори я чатик не читал почти(
 
-kirill.mokevnin [5:09 PM] 
-https://docs.google.com/spreadsheets/d/1vV6wnFWjLITit2_XIl-qRMInp95KrtuIWEn3P_PGfPM/edit#gid=0
-
 nitive [5:11 PM] 
 @v.kolesnikov: Ты куда хочешь? Можно в какой-нибудь js-ный, если хочется js/react прокачать, а мне хотелось бы алгоритмов пописать, или ansible/linux прокачать, у тебя с этим гораздо лучше.
-
-[5:11] 
-Давай в лс
 
 ivanlemeshev [5:11 PM] 
 может в гист добавить эту ссылку?
@@ -880,29 +868,16 @@ ivanlemeshev [5:11 PM]
 [5:11] 
 и то кому от какого образа наследоваться, чтобы не потерялось
 
-nitive [5:11 PM] 
- Pinned a message. See all pinned items in this channel.
-kirill.mokevnin
-https://docs.google.com/spreadsheets/d/1vV6wnFWjLITit2_XIl-qRMInp95KrtuIWEn3P_PGfPM/edit#gid=0
-Yesterday at 5:09 PM
-
 v.kolesnikov [5:12 PM] 
 а в дефициете то какие курсы? нужно узкое горлышко всегда закрывать)
 
 sanykey [5:15 PM] 
 SQL говорили.
 
-nitive [5:16 PM] 
-@fatwebdev: ты нашел себе пару?
-
 kirill.mokevnin [5:16 PM] 
 ru.hexlet.io/challenges вот существующие задачки (edited)
 
 fatwebdev [5:16 PM] 
-@nitive: да
-1  
-
-[5:17] 
 @nitive: а ты на чем будешь делать?
 
 cyril [5:17 PM] 
@@ -926,32 +901,8 @@ kirill.mokevnin [5:18 PM]
 cyril [5:19 PM] 
 Можно зайти и снести всё у конкурентов.
 
-[5:19] 
-:simple_smile:
-
-jllfsh [5:20 PM] 
-В таблицу нужно самому данные внести? А то у меня там только комментирование возможно
-
-kirill.mokevnin [5:20 PM] 
-вносит кто то один из пары
-
-[5:20] 
-я вроде твоему напарнику доступ дал
-
-jllfsh [5:20 PM] 
-Ок, тогда у него узнаю
-
-ivanlemeshev [5:21 PM] 
-мы вчера настроили окружение, все работает, но кода много не писали ))
-
 openlibser [5:22 PM] 
 @kirill.mokevnin: я правильно понимаю, что устанавливать софт ансиблом не получится?
-
-kritik94 [5:22 PM] 
-@kirill.mokevnin: я не получал доступа, я же не давал email
-
-jllfsh [5:23 PM] 
-Письмо получал я, но по факту могу только комментировать в файле. ЧЯДНТ?
 
 kirill.mokevnin [5:27 PM] 
 секунду
@@ -964,9 +915,6 @@ kirill.mokevnin [5:27 PM]
 
 [5:28] 
 но если вы очень хотите это реализовать, то можете поднять локальное зеркало какого-нибудь apt (edited)
-
-jllfsh [5:28 PM] 
-@kirill.mokevnin: Спасибо! Теперь работает
 
 kirill.mokevnin [5:29 PM] 
 и из него ставить (но опять же не глобально, а в homedir, который добавить в PATH)
@@ -1010,21 +958,6 @@ kirill.mokevnin [5:40 PM]
 sashashakun [5:40 PM] 
 Понял
 
-krigar1184 [6:17 PM] 
-я ещё никого не нашёл, если чо
-
-kirill.mokevnin [6:19 PM] 
-@agaspher: вроде один остался
-
-[6:19] 
-потому что @k1s не сможет
-
-[6:19] 
-@agaspher: + @krigar1184 угу?
-
-krigar1184 [6:23 PM] 
-я за
-
 anatol_s [6:33 PM] 
 @kirill.mokevnin: Здесь случайно не опечатка `mkdir courses/course-<name>/<lesson-name>_exercise`? Может так `mkdir courses/course-<name>/<lesson-name>/exercise`? (edited)
 
@@ -1037,20 +970,12 @@ sashashakun [7:01 PM]
 anatol_s [7:01 PM] 
 Я копирую его содержимое в `test.js`
 
-zxhell [7:02 PM] 
-joined #hexlet-workshops
-
 sashashakun [7:03 PM] 
 По-моеу это не правильно. Вам нужно сделать module.exports =  %ваша функция% в решении, и const solution =  require("solution") в тесте (edited)
 
 someone [7:04 PM] 
 @anatol_s: я что-то неправильно понимаю? у вас в test.js должен быть тест, а в solution.js - решение (где тут кэп)
 
-anatol_s [7:05 PM] 
-added a Plain Text snippet 
-ReferenceError: assert is not defined
-      at Context.<anonymous> (test.js:3:5)
-Add Comment
 anatol_s [7:06 PM] 
 @someone: все так и есть, но тест не видит решение, потому как в разных файлах они
 
