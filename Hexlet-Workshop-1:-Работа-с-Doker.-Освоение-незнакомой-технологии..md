@@ -1166,9 +1166,6 @@ jougene [7:36 PM]
 [7:36] 
 usr/src/app
 
-hunk13 [7:36 PM] 
-joined #hexlet-workshops
-
 jougene [7:36 PM] 
 там test.js
 
@@ -1219,12 +1216,6 @@ kirill.mokevnin [7:40 PM]
 
 [7:41] 
 порядок такой 1) делаешь репу и внутри правильную структуру соответствующую example 2) добиваешься того что отрабатывают make build, make start, make test 3) пишешь тесты, пишешь код, запускаешь make test (повторяется много раз, пары меняются) 4) заливается код на гитхаб
-
-i_rastypain [7:42 PM] 
- Pinned a message. See all pinned items in this channel.
-kirill.mokevnin
-порядок такой 1) делаешь репу и внутри правильную структуру соответствующую example 2) добиваешься того что отрабатывают make build, make start, make test 3) пишешь тесты, пишешь код, запускаешь make test (повторяется много раз, пары меняются) 4) заливается код на гитхаб
-Yesterday at 7:41 PM
 
 kirill.mokevnin [7:42 PM] 
 какие команды вам надо знать в докере: docker run, docker exec, так же что такое volume
