@@ -1000,17 +1000,17 @@ sashashakun [7:07 PM]
 [7:07] 
 точно
 
-[7:07] 
-да
-
 anatol_s [7:09 PM] 
-added a JavaScript/JSON snippet 
-// Вот тест
-describe("sayHello", function() {
+
+[#TODO редактировать этот сниппет]
+
+``` describe("sayHello", function() {
   it("Говорит \"Hello <name>!\"", function() {
     assert.equal(sayHello("Hexlet"), "Hello Hexlet!");
   });
+```
 Add Comment Click to expand inline 10 lines
+
 sashashakun [7:10 PM] 
 const assert = require("assert") (edited)
 
@@ -1259,12 +1259,6 @@ kirill.mokevnin [7:54 PM]
 sashashakun [7:54 PM] 
 https://floobits.com/help/github
 
-anatol_s [8:01 PM] 
-Ищу пару на JS, у меня все готово, напарник не сможет участвовать:simple_smile:
-
-connacte [8:08 PM] 
-left #hexlet-workshops
-
 sashashakun [8:44 PM] 
 @kirill.mokevnin: подскажи пожалуйста. Смотрю на практику на джаве, и не могу понять как происходит тестирование. По команде
 ```make test```
@@ -1287,13 +1281,8 @@ sashashakun [8:50 PM]
 kirill.mokevnin [8:53 PM] 
 junit вроде есть в нашем образе
 
-mifreal [9:03 PM] 
-@anatol_s: ещё нужен напарник?
-
-anatol_s [9:03 PM] 
-@mifreal: нет, уже нашел.
-
 sheregeda [9:13 PM] 
+[#TODO редактировать сниппет ]
 added a Plain Text snippet 
 RUN { echo 'CREATE OR REPLACE FUNCTION solution() RETURNS table(name varchar(10)) AS $$'; \
       cat /root/solution.sql; \
@@ -1309,6 +1298,7 @@ kirill.mokevnin [9:15 PM]
 это хитрый ход, чтобы в тестах не писать проверок сложных
 
 sheregeda [9:17 PM] 
+[#TODO редактировать сниппет ]
 added a JavaScript/JSON snippet 
 const expectedQuery = db.query('select solution() AS name;');
 Add Comment
