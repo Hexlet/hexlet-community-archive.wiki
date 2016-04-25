@@ -1004,7 +1004,8 @@ anatol_s [7:09 PM]
 
 [#TODO редактировать этот сниппет]
 
-``` describe("sayHello", function() {
+``` 
+  describe("sayHello", function() {
   it("Говорит \"Hello <name>!\"", function() {
     assert.equal(sayHello("Hexlet"), "Hello Hexlet!");
   });
@@ -1261,9 +1262,10 @@ https://floobits.com/help/github
 
 sashashakun [8:44 PM] 
 @kirill.mokevnin: подскажи пожалуйста. Смотрю на практику на джаве, и не могу понять как происходит тестирование. По команде
-```make test```
+`make test`
 буде выполнено это:
-```mkdir -p out
+```
+mkdir -p out
 find . | grep java > sources.txt
 javac @sources.txt -sourcepath src -d out -cp out
 ```
@@ -1434,7 +1436,8 @@ kirill.mokevnin [11:52 PM]
 о чем говорит документация hexlet-exercise-kit
 
 [11:56] 
- ```2. Create Folders
+```
+2. Create Folders
 
 cd hexlet-exercise-kit
 mkdir courses
@@ -2993,8 +2996,8 @@ make test внутри exercise запускается уже внутри до�
 freepad [1:52 PM] 
 Кто использует atom phpcs
 что делать с этим warning
-```A file should declare new symbols (classes, functions, constants, etc.) and cause no other side effects, or it should execute logic with side effects, but should not do both. The first symbol is defined on line 9 and the first side effect is on line 5.at line 1 col 1
-```
+
+> A file should declare new symbols (classes, functions, constants, etc.) and cause no other side effects, or it should execute logic with side effects, but should not do both. The first symbol is defined on line 9 and the first side effect is on line 5.at line 1 col 1
 
 kirill.mokevnin [1:53 PM] 
 надо его прочитать и выполнить описанные рекомендации
