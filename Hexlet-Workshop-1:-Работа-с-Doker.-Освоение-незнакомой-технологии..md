@@ -2032,11 +2032,9 @@ std [2:23 AM]
 
 freepad [2:48 AM] 
 Пишу
-```make start
-```
+`make start`
 а мне консоль ошибка
-```make: *** Нет правила для сборки цели `start'.  Останов.
-```
+`make: *** Нет правила для сборки цели 'start'.  Останов.`
 
 [2:48] 
 что делаю не так?
@@ -2065,9 +2063,6 @@ rende11 [3:02 AM]
 denis.kozlov [3:13 AM] 
 @freepad сделай в Makefile include docker.mk
 
-bcegoqpehu [3:24 AM] 
-joined #hexlet-workshops
-
 freepad [3:28 AM] 
 Все верно подготовил?
 https://github.com/freepad/php-basics_palindrome_challenge
@@ -2087,32 +2082,8 @@ kirill.mokevnin [3:29 AM]
 [3:29] 
 так что в 10 по москве стартуйте
 
-freepad [3:30 AM] 
- Pinned a message. See all pinned items in this channel.
-kirill.mokevnin
-ребят, я завтра буду появляться эпизодически и подсказывать что куда
-Today at 3:29 AM
-
-freepad [3:30 AM] 
- Pinned a message. See all pinned items in this channel.
-kirill.mokevnin
-в принципе многие из вас уже ухватили суть и понимают что надо делать, просьба помочь остальным
-Today at 3:29 AM
-
-freepad [3:30 AM] 
- Pinned a message. See all pinned items in this channel.
-kirill.mokevnin
-если завтра с утра сформируются пары, мы их тоже добавим, даже если я вас не добавил но вы сформировались, то делайте все вместе со всеми
-Today at 3:29 AM
-
 kirill.mokevnin [3:30 AM] 
 если вы закончите свою задачу очень быстро (а многие уже близки к этому), то возьмите какой-нибудь другой курс и прокачайтесь через него (курс с другой технологией).
-
-ortex [3:32 AM] 
-@kirill.mokevnin:  добавь еще пару я и @bcegoqpehu;  почта diskbu@yandex.ru (edited)
-
-brownmoose3q [3:57 AM] 
-добавил
 
 eye [4:04 AM] 
 мейки кажется отработали О.о
