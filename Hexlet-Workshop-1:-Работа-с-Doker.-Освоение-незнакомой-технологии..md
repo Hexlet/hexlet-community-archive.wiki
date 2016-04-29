@@ -2122,12 +2122,13 @@ eye [4:06 AM]
 у меня так ругалось. я потаращился, потупил минут 5. Повторил make test - отработало
 
 ortex [4:07 AM] 
-added a Plain Text snippet 
+```
      Error: connect ECONNREFUSED /var/run/postgresql/.s.PGSQL.5432
       at Object.exports._errnoException (util.js:890:11)
       at exports._exceptionWithHostPort (util.js:913:20)
       at PipeConnectWrap.afterConnect [as oncomplete] (net.js:1061:14)
-Add Comment
+```
+
 eye [4:07 AM] 
 о, да, это что-то более неприятное, на мой вкус.
 
@@ -2146,6 +2147,7 @@ sudo make bash ?
 дойти до пути, на который ругается
 
 ortex [4:14 AM] 
+[TODO: my be expand snippet ??]
 added a Plain Text snippet 
 bash-4.3$ psql
 psql: could not connect to server: Connection refused
@@ -2153,6 +2155,7 @@ psql: could not connect to server: Connection refused
         connections on Unix domain socket "/var/run/postgresql/.s.PGSQL.5432"?
 bash-4.3$ /etc/init.d/postgresql start
 Add Comment Click to expand inline 8 lines
+
 eye [4:17 AM] 
 так.. мы стандартный пример запускаем? набор выполняемых команд тот же?
 а какая операционка? может конфликтует что-то из-за особенностей
