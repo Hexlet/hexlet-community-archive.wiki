@@ -2177,8 +2177,12 @@ https://github.com/ortex/hexlet-workshop
 
 eye [4:23 AM] 
 меня смущает, что изменена структура.
+
 https://floobits.com/Eye/workshop-hexlet-1/file/hexlet-exercise-kit/Makefile:1
-https://floobits.com/Eye/workshop-hexlet-1/file/hexlet-exercise-kit/courses/challenge-courseslug/courseslug-happy_numbers_challenge/Makefile:1
+
+https://floobits.com/Eye/workshop-hexlet-1/file/hexlet-exercise-kit/courses/challenge-courseslug/courseslug-
+happy_numbers_challenge/Makefile:1
+
 вот при такой конфигурации у меня сработало на убунте
 
 ortex [4:24 AM] 
