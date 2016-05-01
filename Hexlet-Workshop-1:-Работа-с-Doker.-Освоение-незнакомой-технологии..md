@@ -2216,6 +2216,7 @@ docker run -d -t \
                 -v /Users/andrew/workspace/hexlet-workshop/courses/challenge-courseslug/workshop_challenge/services.conf:/etc/supervisor/conf.d/services.conf \
                 -v /Users/andrew/workspace/hexlet-workshop/courses/challenge-courseslug/workshop_challenge/exercise/:/usr/src/app \
 Add Comment Click to expand inline 11 lines
+
 ortex [4:38 AM] 
 теперь не стартует
 
@@ -2262,7 +2263,6 @@ capatillo [7:05 AM]
 
 capatillo [8:11 AM] 
 uploaded and commented on an image: react exercise 
-1 Comment
 это имена челленджей ?
 
 kirill.mokevnin [10:27 AM] 
@@ -2297,9 +2297,6 @@ kirill.mokevnin [10:48 AM]
 
 dmitriy.nesvitaylo [10:51 AM] 
 может кто-то скинуть таблицу пар на воркшоп?
-
-kirill.mokevnin [10:53 AM] 
-https://docs.google.com/spreadsheets/d/1vV6wnFWjLITit2_XIl-qRMInp95KrtuIWEn3P_PGfPM/edit#gid=0
 
 dmitriy.nesvitaylo [10:53 AM] 
 спасибо
@@ -2357,21 +2354,6 @@ http://citforum.ru/SE/testing/mod_test/1.gif (5KB)
 [11:04] 
 это не относится к курсу по reactjs, потому что писать через TDD интерфейсы крайне тяжело и не эффективно, поэтому тесты надо писать одновременно с кодом
 
-ivanlemeshev [11:23 AM] 
-кто еще без пары?
-
-[11:23] 
-и хочет участвовать?
-
-ivanlemeshev [11:28 AM] 
-я не смогу участвовать нужна пара для @i_rastypain
-
-macoso [11:46 AM] 
-@ivanlemeshev  какой язык?
-
-ivanlemeshev [11:47 AM] 
-sql + js для тестов
-
 macoso [11:49 AM] 
 Я знаю js на начальном, sql не знаю
 
@@ -2380,9 +2362,6 @@ macoso [11:49 AM]
 
 [11:50] 
 Чем тормозить
-
-ivanlemeshev [11:50 AM] 
-плохой подход)
 
 bedman [11:53 AM] 
 лучше тормозить пробовать, и ничего не получится,  чем вообще не попробовать, так хотя бы опыт будет
@@ -2394,31 +2373,13 @@ macoso [11:53 AM]
 Если он согласен взять балласт, то я согласен
 
 [11:56] 
-:joy:
-
-[11:56] 
 Не хочу навязываться (edited)
-
-ivanlemeshev [11:56 AM] 
-его пока здесь нет, ждем, может кто еще захочет)
 
 mifreal [11:56 AM] 
 Я пока не пойму, есть у меня пара или нет. @brokoli кто-нибудь видел?
 
-ivanlemeshev [11:57 AM] 
-не видел
-
-iandrew [12:08 PM] 
-joined #hexlet-workshops
-
 krigar1184 [12:12 PM] 
 Ребят, кто юзает floobits с атомом, ни у кого не было ошибки Uncaught TypeError: string.indexOf is not a function при попытке присоединиться к воркспейсу?
-
-ivanlemeshev [12:12 PM] 
-не было вроде такого
-
-i_rastypain [12:13 PM] 
-@macoso ты тут? (edited)
 
 macoso [12:13 PM] 
 Здеся
@@ -2432,23 +2393,9 @@ jllfsh [12:15 PM]
 bedman [12:15 PM] 
 оох как много всего надо сделать
 
-ivanlemeshev [12:16 PM] 
-кто пишет, зачем пишут?)
-
-[12:16] 
-это же нужно во время воркшопа делть
-
-[12:16] 
-какой смысл заранее все это делать)
 
 bedman [12:16 PM] 
 а кто пишет?
-
-jllfsh [12:16 PM] 
-Т.е. моих действий достаточно?
-
-ivanlemeshev [12:16 PM] 
-по идее да
 
 mifreal [12:16 PM] 
 Нужно писать тесты для тестов? Или сразу для упражнений?
@@ -2499,13 +2446,10 @@ goplon [12:28 PM]
 да на маке
 
 ivanlemeshev [12:29 PM] 
-uploaded and commented on an image: 2016-04-02_12-28-21.png 
-1 Comment
 @goplon: тогда просто ставишь докер тулбокс и запускаешь это и дальше уже работаешь с докером
 
 twilingway [12:30 PM] 
 Утро
-1  
 
 goplon [12:33 PM] 
 hexlet-exercise-kit/courses/course-name/name_exercise
