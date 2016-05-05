@@ -2478,12 +2478,6 @@ goplon [12:39 PM]
 i_rastypain [12:39 PM] 
 @openlibser: да, всё что угодно)
 
-brownmoose3q [12:40 PM] 
-https://hexlet-ru.slack.com/archives/hexlet-workshops/p1459533409002273
-
-[12:40] 
-немножко про названия
-
 openlibser [12:41 PM] 
 А доступа к интернету из контейнера не будет?
 
@@ -2505,7 +2499,6 @@ kirill.mokevnin [12:44 PM]
 
 sora [12:44 PM] 
 https://github.com/jougene/programming_basics_bricks_count_challenge (edited)
-3  
 
 brownmoose3q [12:48 PM] 
 https://github.com/BrownMoose3Q/php_functional_up_your_eyes_challenge ? (edited)
@@ -2530,16 +2523,6 @@ sora [12:51 PM]
 [12:51] 
 https://github.com/jougene/programming_basics_bricks_count_challenge
 
-[12:51] 
-https://hexlet-ru.slack.com/archives/hexlet-workshops/p1459573108002576
-1  
-
-brownmoose3q [12:51 PM] 
-@iandrew:  you're in
-
-versusbassz [12:54 PM] 
-@kirill.mokevnin: можно реализовывать задачи из codebattle? (edited)
-
 --
 
 ## начало воркшопа
@@ -2549,13 +2532,9 @@ kirill.mokevnin [12:54 PM]
 
 [12:54] 
 можно все, главное чтобы задача не требовала знаний больше чем в курсе
-8 5 1  
 
 moofkit [1:05 PM] 
 так а бриф то будет?)
-
-lexus [1:05 PM] 
-joined #hexlet-workshops
 
 kirill.mokevnin [1:05 PM] 
 а вчера уже все проговорили)
@@ -2569,20 +2548,8 @@ kirill.mokevnin [1:05 PM]
 [1:06] 
 да!
 
-ricpic [1:06 PM] 
-joined #hexlet-workshops
-
-krigar1184 [1:11 PM] 
-https://docs.google.com/spreadsheets/d/1vV6wnFWjLITit2_XIl-qRMInp95KrtuIWEn3P_PGfPM/edit#gid=0 мы работаем с agaspher, поправьте
-
 sora [1:12 PM] 
-Я правильно понял что корневая директория должна быть hexlet-exercise-kit
-
-[1:12] 
-?
-
-alexandr056 [1:12 PM] 
-joined #hexlet-workshops
+Я правильно понял что корневая директория должна быть hexlet-exercise-kit?
 
 sora [1:12 PM] 
 И потом courses/challenge-courseslug/courseslug-<challenge_name>_challenge\
@@ -2590,32 +2557,16 @@ sora [1:12 PM]
 alexandr056 [1:13 PM] 
 новичкам тут тяжко будет?
 
-alexander37137 [1:14 PM] 
-joined #hexlet-workshops. Also, @dzhakhar joined, @jokius joined.
-
 kirill.mokevnin [1:16 PM] 
 @alexandr056: не важно как будет главное участие!
 
 [1:16] 
 кто еще пару ищет?
 
-kny [1:16 PM] 
-joined #hexlet-workshops
-
 sora [1:17 PM] 
 uploaded an image: Снимок экрана 2016-04-02 в 10.17.12.png 
-Add Comment
-sora [1:17 PM] 
+
 Правильная структура директорий проекта?
-
-alexandr056 [1:18 PM] 
-блин с настройками орпаздал(((( не прочит
-
-[1:18] 
-ал че сделать надо(
-
-[1:18] 
-ребят а будет запись типа вебинара?
 
 kirill.mokevnin [1:18 PM] 
 вы себе пару найдите и вперед
@@ -2634,9 +2585,6 @@ kirill.mokevnin [1:18 PM]
 
 [1:19] 
 у меня сотни упражнений
-
-amorroma [1:21 PM] 
-left #hexlet-workshops
 
 alexandr056 [1:22 PM] 
 первый раз тут ниче не пойму? есть инструкции для таких как я?)
@@ -2685,9 +2633,6 @@ kirill.mokevnin [1:33 PM]
 [1:33] 
 тут видно что он не работает
 
-obojdi [1:35 PM] 
-есть кто без пары? :slowpoke:
-
 kirill.mokevnin [1:35 PM] 
 https://docs.docker.com/engine/installation/windows/ вот инструкция
 
@@ -2696,18 +2641,12 @@ https://gyazo.com/4e04bfffc4d61a39601fadebe21107b1
 
 jougene [1:35 PM] 
 uploaded an image: Снимок экрана от 2016-04-02 10:33:19.png 
-Add Comment
-rgordeev [1:35 PM] 
-joined #hexlet-workshops
 
 kirill.mokevnin [1:36 PM] 
 @rende11: проверь так как оно просит, реальным запуском
 
 [1:36] 
 docker run -it ubuntu bash
-
-vktrtz [1:36 PM] 
-joined #hexlet-workshops
 
 kirill.mokevnin [1:36 PM] 
 а еще лучше docker run -it hexlet/hexlet-base /bin/bash
