@@ -2560,9 +2560,6 @@ alexandr056 [1:13 PM]
 kirill.mokevnin [1:16 PM] 
 @alexandr056: не важно как будет главное участие!
 
-[1:16] 
-кто еще пару ищет?
-
 sora [1:17 PM] 
 uploaded an image: Снимок экрана 2016-04-02 в 10.17.12.png 
 
@@ -2651,9 +2648,6 @@ docker run -it ubuntu bash
 kirill.mokevnin [1:36 PM] 
 а еще лучше docker run -it hexlet/hexlet-base /bin/bash
 
-[1:36] 
-@obojdi: + @alexandr056 ?
-
 jougene [1:36 PM] 
 а как все в докере то запускать?
 
@@ -2662,7 +2656,7 @@ obojdi [1:37 PM]
 
 mrtheyann [1:37 PM] 
 uploaded an image: у нас тут тоже небольшой трабл с руби 
-Add Comment
+
 jougene [1:37 PM] 
 правильно ли что у нас первая строчка в докерфайле FROM hexlet/hexlet-javascript
 
@@ -2772,8 +2766,7 @@ https://github.com/Hexlet/example_challenge ваш репозиторий дол
 
 jougene [1:45 PM] 
 uploaded an image: Снимок экрана от 2016-04-02 10:45:15.png 
-Add Comment
-jougene [1:45 PM] 
+
 правильно ли все?
 
 kirill.mokevnin [1:45 PM] 
@@ -2829,7 +2822,7 @@ mrtheyann [1:50 PM]
 
 sora [1:51 PM] 
 uploaded an image: Снимок экрана 2016-04-02 в 10.49.44.png 
-Add Comment
+
 sora [1:51 PM] 
 Такая ерунда.
 
