@@ -3056,9 +3056,6 @@ sora [2:08 PM]
 kirill.mokevnin [2:08 PM] 
 это надо было делать после моей первой просьбы :wink: (edited)
 
-hrom [2:09 PM] 
-joined #hexlet-workshops
-
 pgavrilov [2:09 PM] 
 @kirill.mokevnin: дико извиняюсь, выкачали вообщем контейнеры hexlet base и контейнер для языка js теперь нужно зайти в контейнер и проверить команды make
 
