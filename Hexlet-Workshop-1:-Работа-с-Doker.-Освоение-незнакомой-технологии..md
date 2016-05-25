@@ -3183,17 +3183,11 @@ sora [2:19 PM]
 jougene [2:19 PM] 
 Кирилл прости нас за нервотрепку ))
 
-jougene [2:20 PM] 
-uploaded an image: Снимок экрана от 2016-04-02 11:19:45.png 
-Add Comment
 kirill.mokevnin [2:20 PM] 
 прощу когда сделаете три задания
 
 [2:20] 
 :wink:
-
-ihorbryk [2:20 PM] 
-joined #hexlet-workshops
 
 eye [2:21 PM] 
 не получается разнести по файлам solution и test в js... какой-то аналог import/require существует? и где можно почитать.. (edited)
@@ -3332,9 +3326,6 @@ kirill.mokevnin [2:31 PM]
 
 dmitriy.nesvitaylo [2:32 PM] 
 я просто радовался что новый курс бесплатный появился.
-
-chook [2:33 PM] 
-joined #hexlet-workshops
 
 dmitriy.nesvitaylo [2:33 PM] 
 ругается на import
