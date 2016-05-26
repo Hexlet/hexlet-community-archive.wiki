@@ -3383,7 +3383,7 @@ kirill.mokevnin [2:35 PM]
 
 alen [2:40 PM] 
 uploaded an image: у меня на этапе make start ошибку выдает 
-Add Comment
+
 kirill.mokevnin [2:41 PM] 
 покажите где тут ошибка?
 
@@ -3395,7 +3395,7 @@ sora [2:41 PM]
 
 alen [2:41 PM] 
 uploaded an image: Screen Shot 2016-04-02 at 2.41.30 PM.jpg 
-Add Comment
+
 kirill.mokevnin [2:42 PM] 
 @alen вам надо прочитать очень внимательно всю мою переписку с @sora
 
@@ -3480,7 +3480,8 @@ jougene [3:05 PM]
 godod [3:06 PM] 
 @jougene:
 
-```docker run -d -t \
+```
+docker run -d -t \
         -v C:/Users/Denis/reactjs_photo_challenge/services.conf:/etc/supervisor/conf.d/services.conf \
         -v C:/Users/Denis/reactjs_photo_challenge/exercise/:/usr/src/app \
         -v C:/Users/Denis/reactjs_photo_challenge/exercise_internal:/exercise_internal \
