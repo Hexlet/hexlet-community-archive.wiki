@@ -3580,9 +3580,11 @@ pgavrilov [3:21 PM]
 make test
 
 [3:21] 
-make: Entering directory `/usr/src/app'
-make: Nothing to be done for `test'.
-make: Leaving directory `/usr/src/app'
+make: Entering directory `/usr/src/app`
+
+make: Nothing to be done for `test`.
+
+make: Leaving directory `/usr/src/app`
 
 [3:21] 
 че так
