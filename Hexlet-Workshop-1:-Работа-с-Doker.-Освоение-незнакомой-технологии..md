@@ -3599,14 +3599,16 @@ kirill.mokevnin [3:22 PM]
 и?
 
 sora [3:22 PM] 
-```ip110:programming_basics_bricks-count_challenge timur$ make start
+```
+ip110:programming_basics_bricks-count_challenge timur$ make start
 
 docker run -d -t \
         -v /Volumes/HOME/timur/vagrant/hexlet-workshop/courses/challenge-programming-basics/programming_basics_bricks-count_challenge/services.conf:/etc/supervisor/conf.d/services.conf \
         -v /Volumes/HOME/timur/vagrant/hexlet-workshop/courses/challenge-programming-basics/programming_basics_bricks-count_challenge/exercise/:/usr/src/app \
         -v /Volumes/HOME/timur/vagrant/hexlet-workshop/courses/challenge-programming-basics/programming_basics_bricks-count_challenge/exercise_internal:/exercise_internal \
         -p 8000:8000 -p 8080:8080 --name programming_basics_bricks-count_challenge_container programming_basics_bricks-count_challenge_image
-379acb0912d5e4403e578231a93f0432f9533646deadea7cc6c3af63ff248937```
+379acb0912d5e4403e578231a93f0432f9533646deadea7cc6c3af63ff248937
+```
 
 kirill.mokevnin [3:22 PM] 
 если внутри пустая папка то значит не все работает
@@ -3672,7 +3674,9 @@ twilingway [3:26 PM]
 и подключи заново
 
 sora [3:27 PM] 
-```ip110:programming_basics_bricks-count_challenge timur$ docker run -d -t -v /Volumes/HOME/timur/vagrant/hexlet-workshop/courses/challenge-programming-basics/programming_basics_bricks-count_challenge/exercise/:/usr/src/app --name programming_basics_bricks-count_challenge_container programming_basics_bricks-count_challenge_image```
+```
+ip110:programming_basics_bricks-count_challenge timur$ docker run -d -t -v /Volumes/HOME/timur/vagrant/hexlet-workshop/courses/challenge-programming-basics/programming_basics_bricks-count_challenge/exercise/:/usr/src/app --name programming_basics_bricks-count_challenge_container programming_basics_bricks-count_challenge_image
+```
 
 [3:27] 
 Сделал так руками, папка пустаяя
@@ -3685,10 +3689,14 @@ aleks [3:30 PM]
 
 akasstalkalex [3:31 PM] 
 кто сможет подсказать, у меня наверху файла есть
-```require 'wrong/assert'
-include Wrong::Assert```
+```
+require 'wrong/assert'
+include Wrong::Assert
+```
 но, когда запускаю `ruby solution.rb` он ругается
-```in `require': cannot load such file -- wrong/assert (LoadError)```
+```
+in `require': cannot load such file -- wrong/assert (LoadError)
+```
 (edited)
 
 twilingway [3:31 PM] 
@@ -3729,12 +3737,6 @@ twilingway [3:49 PM]
 
 kirill.mokevnin [3:49 PM] 
 самое главное понятно ли как работает docker run -it -v <path outside>:<path inside> … ?
-
-twilingway [3:49 PM] 
-@kirill.mokevnin: с напарником сделали простое задание по примеру
-https://github.com/sheregeda/workshop-hexlet-1
-
-Подскажи, эта заготовка норм? Достаточно ли чтобы make build make start make test проходили успешно?
 
 sora [3:49 PM] 
 Увы нет. Точно понял что проблема с правами видимо, когда подключаешь другие директории все ок, видны только папки а файлы нет
