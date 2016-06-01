@@ -3847,9 +3847,6 @@ https://github.com/jougene/programming_basics_bricks_count_challenge/blob/master
 https://www.dropbox.com/s/3w761fgnfo6zz23/Screenshot%202016-04-02%2013.56.56.png?dl=0
 
 kirill.mokevnin [3:57 PM] 
- shared an image: Screenshot 2016-04-02 13.56.56.png 
-Add Comment
-kirill.mokevnin [3:57 PM] 
 это все глобально стоит
 
 [3:58] 
@@ -4008,7 +4005,9 @@ maximtop [4:09 PM]
 cannot resolve symbol pascal
 
 sora [4:09 PM] 
-```ip110:programming_basics_bricks-count_challenge timur$ docker run -it -v /Volumes/HOME/timur/projects/hexlet-workshop/courses/challenge-programming-basics/programming_basics_bricks-count_challenge/exercise/:/usr/src/app hexlet/hexlet-javascript bash```
+```
+ip110:programming_basics_bricks-count_challenge timur$ docker run -it -v /Volumes/HOME/timur/projects/hexlet-workshop/courses/challenge-programming-basics/programming_basics_bricks-count_challenge/exercise/:/usr/src/app hexlet/hexlet-javascript bash
+```
 
 maximtop [4:09 PM] 
 в чем может быть проблема?
@@ -4023,8 +4022,10 @@ kirill.mokevnin [4:10 PM]
 из той же папки
 
 sora [4:10 PM] 
-```ip110:programming_basics_bricks-count_challenge timur$ ls /Volumes/HOME/timur/projects/hexlet-workshop/courses/challenge-programming-basics/programming_basics_bricks-count_challenge/exercise/
-Makefile    solution.js    test.js```
+```
+ip110:programming_basics_bricks-count_challenge timur$ ls /Volumes/HOME/timur/projects/hexlet-workshop/courses/challenge-programming-basics/programming_basics_bricks-count_challenge/exercise/
+Makefile    solution.js    test.js
+```
 
 kirill.mokevnin [4:10 PM] 
 docker -v ?
