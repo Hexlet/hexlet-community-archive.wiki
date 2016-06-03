@@ -4191,8 +4191,11 @@ kirill.mokevnin [4:20 PM]
 на маке домашняя директория в другом месте находится
 
 [4:20] 
- ``` ~$ pwd
+ ``` 
+~$ pwd
+
 /Users/mokevnin
+
 ```
 @sora
 
@@ -4207,7 +4210,8 @@ mrtheyann [4:21 PM]
 
 ловим ошибку при require 'solution.rb'
 
-```root@dda72b4c026a:/usr/src/app# make test
+```
+root@dda72b4c026a:/usr/src/app# make test
 /usr/lib/ruby/2.2.0/rubygems/core_ext/kernel_require.rb:54:in `require': cannot load such file -- solution.rb (LoadError)
     from /usr/lib/ruby/2.2.0/rubygems/core_ext/kernel_require.rb:54:in `require'
     from test.rb:1:in `<main>'
@@ -4304,9 +4308,11 @@ kirill.mokevnin [4:23 PM]
 [4:23] 
 у вас файлы рядом лежать
 
-fox [4:24 PM] 
+fox [4:24 PM]
+``` 
 root@dda72b4c026a:/usr/src/app# ls
 Makefile  solution.rb  test.rb
+```
 
 kirill.mokevnin [4:24 PM] 
 это однозначно говорит о том что такой способ включения require ‘exercise/solution.rb’  не может заработать физически
