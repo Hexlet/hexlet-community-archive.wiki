@@ -4252,9 +4252,11 @@ kirill.mokevnin [4:21 PM]
 make attach?
 
 sora [4:22 PM] 
-```ip110:~ timur$ pwd
+```
+ip110:~ timur$ pwd
 /Volumes/HOME/timur
-ip110:~ timur$```
+ip110:~ timur$
+```
 (edited)
 
 kirill.mokevnin [4:22 PM] 
@@ -4321,10 +4323,12 @@ kirill.mokevnin [4:24 PM]
 никогда ни в одном языке
 
 fox [4:24 PM] 
+```
 root@dda72b4c026a:/usr/src/app# make test
 /usr/lib/ruby/2.2.0/rubygems/core_ext/kernel_require.rb:54:in `require': cannot load such file -- solution.rb (LoadError)
     from /usr/lib/ruby/2.2.0/rubygems/core_ext/kernel_require.rb:54:in `require'
     from test.rb:1:in `<main>'
+```
 
 kirill.mokevnin [4:24 PM] 
 ну потому что это в другом совершенно проблема
