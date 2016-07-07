@@ -62,3 +62,4 @@ https://github.com/Hexlet/hexlet-slack-archive/wiki/%D0%9F%D1%80%D0%BE-%D1%81%D0
 * [Отличия между аутсорсом, фрилансом и продуктовой разработкой (12.06.2016)] (https://github.com/Hexlet/hexlet-slack-archive/wiki/%5B2016---06---12%5D-Отличия-между-аутсорсом,-фрилансом-и-продуктовой-разработкой)
 * [Полиморфизм и диспетчеризация (#computer_science) 17.06.2016](https://github.com/Hexlet/hexlet-slack-archive/wiki/%D0%9F%D0%BE%D0%BB%D0%B8%D0%BC%D0%BE%D1%80%D1%84%D0%B8%D0%B7%D0%BC-%D0%B8-%D0%B4%D0%B8%D1%81%D0%BF%D0%B5%D1%82%D1%87%D0%B5%D1%80%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F-(%23computer_science)-17.06.2016)
 * [слаконар: Про редактор EMacs (нужна редакция)] (https://github.com/Hexlet/hexlet-slack-archive/wiki/%D1%81%D0%BB%D0%B0%D0%BA%D0%BE%D0%BD%D0%B0%D1%80:-%D0%9F%D1%80%D0%BE-%D1%80%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%BE%D1%80-EMacs)
+* [Как понять замыкания - от недоумения к изумлению]
