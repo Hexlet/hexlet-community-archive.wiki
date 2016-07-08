@@ -4674,8 +4674,6 @@ bcegoqpehu [4:45 PM]
 что нужно сделать, чтобы import fs from 'fs'; заработал? ) (edited)
 
 sheregeda [4:45 PM] 
-https://hexlet-ru.slack.com/archives/hexlet-workshops/p1459593385003391
-
 const assert = require('assert');
 заменить на  
 import assert from 'assert';
@@ -4764,9 +4762,6 @@ https://github.com/Hexlet/example_challenge
 godod [4:51 PM] 
 У меня как была проблема с /usr/src/app так и осталась. У напарника все запускается
 
-kritik94 [4:51 PM] 
-а во сколько окончание всего мероприятия?
-
 kirill.mokevnin [4:51 PM] 
 при этом если вы снаружи сделаете  ps auxf
 
@@ -4824,9 +4819,6 @@ greencode [4:56 PM]
 
 versusbassz [4:56 PM] 
 я не могу найти в этой горе текста уже ничео :disappointed:
-
-borisk [4:56 PM] 
-joined #hexlet-workshops
 
 kirill.mokevnin [4:56 PM] 
 https://www.dropbox.com/s/f3aqwabbdbojhu6/Screenshot%202016-04-02%2014.56.27.png?dl=0
