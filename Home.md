@@ -3,6 +3,7 @@
 В [слак-чате Хекслета](http://slack-ru.hexlet.io/) каждый день проходят интересные и полезные беседы. Здесь мы сохраняем лучшие из них. 
 
 Правки и добавления приветствуются. 
+* [Хорошие и плохие вакансии (#general) xx.03.2018](https://github.com/Hexlet/hexlet-slack-archive/wiki/Хорошие-и-плохие-вакансии-(%23general)-%3F%3F.03.2018)
 * [Организационные вопросы, agile и все все все, (#general) 28.12.2017](https://github.com/Hexlet/hexlet-slack-archive/wiki/%5B2017-12-28%5D-%D0%9E%D1%80%D0%B3%D0%B0%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B,-agile-%D0%B8-%D0%B2%D1%81%D0%B5-%D0%B2%D1%81%D0%B5-%D0%B2%D1%81%D0%B5.)
 * [О реляционных базах данных, (#general) 06.10.2017](https://github.com/Hexlet/hexlet-slack-archive/wiki/О-реляционных-базах-данных,-(%23general)-06.10.2017)
 * [Разбор кейса «смена емейла» со всеми ньюансами (#general) 22.09.2017.](https://github.com/Hexlet/hexlet-slack-archive/wiki/%D0%A0%D0%B0%D0%B7%D0%B1%D0%BE%D1%80-%D0%BA%D0%B5%D0%B9%D1%81%D0%B0-%C2%AB%D1%81%D0%BC%D0%B5%D0%BD%D0%B0-%D0%B5%D0%BC%D0%B5%D0%B9%D0%BB%D0%B0%C2%BB-%D1%81%D0%BE-%D0%B2%D1%81%D0%B5%D0%BC%D0%B8-%D0%BD%D1%8C%D1%8E%D0%B0%D0%BD%D1%81%D0%B0%D0%BC%D0%B8,-%D0%BE%D1%82-%D0%B8%D0%B4%D0%B5%D0%B8-%D0%B4%D0%BE-%D1%80%D0%B5%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8,-%D1%81%D0%BE%D1%81%D1%82%D0%BE%D1%8F%D0%BD%D0%B8%D1%8F-%D0%B8-%D0%BF%D0%BE%D0%B4%D0%B2%D0%BE%D0%B4%D0%BD%D1%8B%D0%B5-%D0%BA%D0%B0%D0%BC%D0%BD%D0%B8-(%23general)-22.09.2017)
