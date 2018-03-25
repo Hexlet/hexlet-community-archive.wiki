@@ -3,6 +3,7 @@
 В [слак-чате Хекслета](http://slack-ru.hexlet.io/) каждый день проходят интересные и полезные беседы. Здесь мы сохраняем лучшие из них. 
 
 Правки и добавления приветствуются. 
+* [Процессы культы карго бизнес команда менеджеры коллеги упыри (#general) XX.03.2018](https://github.com/Hexlet/hexlet-slack-archive/wiki/Процессы-культы-карго-бизнес-команда-менеджеры-коллеги-упыри-(%23general)-XX.03.2018)
 * [Хорошие и плохие вакансии (#general) xx.03.2018](https://github.com/Hexlet/hexlet-slack-archive/wiki/Хорошие-и-плохие-вакансии-(%23general)-%3F%3F.03.2018)
 * [Организационные вопросы, agile и все все все, (#general) 28.12.2017](https://github.com/Hexlet/hexlet-slack-archive/wiki/%5B2017-12-28%5D-%D0%9E%D1%80%D0%B3%D0%B0%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B,-agile-%D0%B8-%D0%B2%D1%81%D0%B5-%D0%B2%D1%81%D0%B5-%D0%B2%D1%81%D0%B5.)
 * [О реляционных базах данных, (#general) 06.10.2017](https://github.com/Hexlet/hexlet-slack-archive/wiki/О-реляционных-базах-данных,-(%23general)-06.10.2017)
