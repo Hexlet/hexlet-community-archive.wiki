@@ -1,187 +1,180 @@
-kirill.mokevnin [8:40 PM]
+**kirill.mokevnin [8:40 PM]**
 во всех вакансиях пишут надо знать SOLID
 на любую должность практически (edited)
 ладно верстальщикам не пишут
 в общем складывается ощущение что солид это то без чего код не полетит
 и только он спасет нас
 
-sunscreed [8:38 PM]
-+
-
-isergius [8:39 PM]
-1эсникам
-
-kirill.mokevnin [8:40 PM]
+**kirill.mokevnin [8:40 PM]**
 сформулируйте первый принцип плс
 S
 
-sashashakun [8:40 PM]
+**sashashakun [8:40 PM]**
 Single responsibility
 
-isergius [8:40 PM]
+**isergius [8:40 PM]**
 только одна ответственность
 
-Ivan Levchuk [8:40 PM]
+**Ivan Levchuk [8:40 PM]**
 принцип единой ответственности
 
-kirill.mokevnin [8:41 PM]
+**kirill.mokevnin [8:41 PM]**
 одна ответственность у кого?
 
-m1neral [8:41 PM]
+**m1neral [8:41 PM]**
 https://moikrug.ru/vacancies?city_id=&location=&page=2&q=SOLID&type=all&utf8=%E2%9C%93
 
 46 вансий из 989 (edited)
 
-mattspr [8:41 PM]
+**mattspr [8:41 PM]**
 принцип единой ответственности, функция должна выполнять одну задачу
 
-uunnamed [8:41 PM]
+**uunnamed [8:41 PM]**
 звучит как заклинание)
 
-isergius [8:41 PM]
+**isergius [8:41 PM]**
 у модуля
 
-Serg [8:41 PM]
+**Serg [8:41 PM]**
 одна причина для изменения класса
 
-sashashakun [8:41 PM]
+**sashashakun [8:41 PM]**
 У сущности
 
-trofivan [8:41 PM]
+**trofivan [8:41 PM]**
 у объекта
 
-kirill.mokevnin [8:41 PM]
+**kirill.mokevnin [8:41 PM]**
 :smile:
 5 ответов и все разные
 
-akav [8:41 PM]
+**akav [8:41 PM]**
 Каждая фунция должна делать что-то одно
 
-kirill.mokevnin [8:41 PM]
+**kirill.mokevnin [8:41 PM]**
 вот это начало
 
-Ivan Levchuk [8:41 PM]
+**Ivan Levchuk [8:41 PM]**
 high coupling, low cohesion
 
-kirill.mokevnin [8:41 PM]
+**kirill.mokevnin [8:41 PM]**
 так то есть получается что у принципа нет единого понимания?
 
-Ivan Levchuk [8:42 PM]
+**Ivan Levchuk [8:42 PM]**
 да вроде все примерно про одно и тоже пишут
 
-mattspr [8:42 PM]
+**mattspr [8:42 PM]**
 ну типа модуль юзер должен делать только что то с юзером
 
-Ivan Levchuk [8:42 PM]
+**Ivan Levchuk [8:42 PM]**
 только своими словами
 или нет? (edited)
 
-melodyn [8:42 PM]
+**melodyn [8:42 PM]**
 Единое понимание принципа единства
 
-kirill.mokevnin [8:42 PM]
+**kirill.mokevnin [8:42 PM]**
 “функция должна делать что то одно” и “high coupling, low cohesion”
 
-melodyn [8:42 PM]
+**melodyn [8:42 PM]**
 Один класс - одна ответственность
 
-kirill.mokevnin [8:42 PM]
+**kirill.mokevnin [8:42 PM]**
 это абсолютно разные вещи
 как и класс vs функция
 
-isergius [8:43 PM]
+**isergius [8:43 PM]**
 объект, функция, пакет = модуль
 
 aelaa [8:44 PM]
 блок кода внутри if тоже модуль?)
 
-isergius [8:44 PM]
+**isergius [8:44 PM]**
 а еще библиотека
 
-kirill.mokevnin [8:44 PM]
+**kirill.mokevnin [8:44 PM]**
 покажите что вы имеете ввиду под “функция должна делать что то одно”
 
-sunscreed [8:44 PM]
+**sunscreed [8:44 PM]**
 По ходу я тут один, кто только что, впервые в жизни прочел в википедии что такое SOLID :man-facepalming:
 
-isergius [8:44 PM]
+**isergius [8:44 PM]**
 и даже можно туда сервис добавить
 
-kirill.mokevnin [8:44 PM]
+**kirill.mokevnin [8:44 PM]**
 что за проблема такая, что все пишут функции которые делают много разных вещей?
 что аж надо было принцип придумать про это и соблюдать его
 
-stonegod [8:45 PM]
+**stonegod [8:45 PM]**
 Главно код?
 
-kirill.mokevnin [8:45 PM]
+**kirill.mokevnin [8:45 PM]**
 во всех источниках связанных с S написано “класс должен блабла ”
 “принцип объектно ориентированного программирования”
 
-dimonnwc3 [8:45 PM]
+**dimonnwc3 [8:45 PM]**
 функции которые делают много вещей, сложно читать, сложно писать, сложно тестировать
 
-trofivan [8:45 PM]
+**trofivan [8:45 PM]**
 Одна ответственность должна быть у объекта, и она должна быть упакована в класс.
 
-melodyn [8:45 PM]
+**melodyn [8:45 PM]**
 При чём тут функции? ООП же
 
-akav [8:45 PM]
+**akav [8:45 PM]**
 Ну если функция говорит что она выдаст отформатированную строку то она не должна читать из файла.
 
-sunscreed [8:46 PM]
+**sunscreed [8:46 PM]**
 И концов не найти потом, видимо. Это про функции.
 
-mattspr [8:46 PM]
+**mattspr [8:46 PM]**
 да всё ооп прошлый век
 
-kirill.mokevnin [8:46 PM]
+**kirill.mokevnin [8:46 PM]**
 вы сейчас путаете теплое с мягким, побочные эффекты внутри функции это ортогональная проблема
 прочитайте определение S, оно всегда про класс
 
-melodyn [8:47 PM]
+**melodyn [8:47 PM]**
 uploaded this image: image 
 
-
-Ivan Levchuk [8:47 PM]
+**Ivan Levchuk [8:47 PM]**
 все верно, это про класс, давайте вернемся к обсуждению почему это не нужно)
 
-kirill.mokevnin [8:47 PM]
+**kirill.mokevnin [8:47 PM]**
 ладно вру, про модули тоже
 
-Anatolii [8:48 PM]
+**Anatolii [8:48 PM]**
 A class should have only one reason to change.
 Robert C. Martin
 
-akav [8:48 PM]
+**akav [8:48 PM]**
 Но ведь модуль может быть просто набором функций (edited)
 
-kirill.mokevnin [8:49 PM]
+**kirill.mokevnin [8:49 PM]**
 давайте сначала про классы
 кто скажет что такое инкапсуляция?
 это не такой простой вопрос как может показаться)
 
-doct0r [8:49 PM]
+**doct0r [8:49 PM]**
 это как киндер сюрприз
 
-kirill.mokevnin [8:49 PM]
+**kirill.mokevnin [8:49 PM]**
 потому что в терминологии адовая путаница (edited)
 
-melodyn [8:49 PM]
+**melodyn [8:49 PM]**
 сокрытие реализации )
 
-mattspr [8:49 PM]
+**mattspr [8:49 PM]**
 скрытие реализации за интерфейсом
 
-sashashakun [8:49 PM]
+**sashashakun [8:49 PM]**
 Сокрытие чего то там
 
-kirill.mokevnin [8:49 PM]
+**kirill.mokevnin [8:49 PM]**
 нет
 хаха!
 
-Vita [8:50 PM]
+**Vita [8:50 PM]**
 повышение абстракции?
 
 akav [8:50 PM]
