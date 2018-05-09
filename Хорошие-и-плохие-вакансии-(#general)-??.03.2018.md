@@ -534,7 +534,8 @@ frontman86 [8:34 PM]
 Допустим ты прошёл собеседование, но работодатель под соусом "тебе нужно доказать, что ты можешь делать нужную ему работу" предлагает испытательный срок 1-3 мес з мин зп. Стоит ли соглашаться?
 
 maxim.bodrus [8:34 PM]
-```Jr Front-end Developer
+```
+Jr Front-end Developer
 Компания:
 Do IT   
 Контактное лицо:
@@ -569,7 +570,8 @@ Additional payments for professional success
 English courses
 Holidays and meetings, poker tournaments, mind games (PubQuiz)
 Comfortable office in the city center
-Rest area```
+Rest area
+```
 
 macoso [8:34 PM]
 Я ушел и все разучились кукожить ссылки. Если навести на серую полоску, то появится крестик. Крестите ссылки чтобы они не занимали много места! (edited)
