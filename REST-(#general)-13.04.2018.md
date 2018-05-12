@@ -632,7 +632,8 @@ kirill.mokevnin [9:50 PM]
 ```At-Least-Once Delivery
 Amazon SQS stores copies of your messages on multiple servers for redundancy and high availability. On rare occasions, one of the servers that stores a copy of a message might be unavailable when you receive or delete a message.
 
-If this occurs, the copy of the message isn't deleted on that unavailable server, and you might get that message copy again when you receive messages. Design your applications to be idempotent (they should not be affected adversely when processing the same message more than once).```
+If this occurs, the copy of the message isn't deleted on that unavailable server, and you might get that message copy again when you receive messages. Design your applications to be idempotent (they should not be affected adversely when processing the same message more than once).
+```
 это по ссылке выше
 в любой подобной системе описывают гарантии доставки
 что это значит на практике?
@@ -1396,7 +1397,8 @@ Now the Person class is REST enabled and can invoke REST services very similarly
 
 # Find a person with id = 1
 tyler = Person.find(1)
-Person.exists?(1)  # => true```
+Person.exists?(1)  # => true
+```
 прикольно да?
 
 neodelf [10:51 PM]
