@@ -31,9 +31,9 @@ zhuck [9:04 PM]
 ... (edited)
 
 kirill.mokevnin [9:06 PM]
-Ключевые слова на почитать 'api rpc soap cobra ipc
+Ключевые слова на почитать `api rpc soap cobra ipc
 Xml-rpc json-rpc
-Stateless statefull'
+Stateless statefull`
 
 naphaso [9:06 PM]
 corba?
