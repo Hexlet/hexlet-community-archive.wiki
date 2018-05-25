@@ -3,7 +3,7 @@
 В [слак-чате Хекслета](http://slack-ru.hexlet.io/) каждый день проходят интересные и полезные беседы. Здесь мы сохраняем лучшие из них. 
 
 Правки и добавления приветствуются. 
-* [ООП и архитектура в 3-м проекте (24.05.2018) #hexlet-projects](https://github.com/Hexlet/hexlet-slack-archive/wiki/%D0%9E%D0%9E%D0%9F-%D0%B8-%D0%B0%D1%80%D1%85%D0%B8%D1%82%D0%B5%D0%BA%D1%82%D1%83%D1%80%D0%B0-%D0%B2-3-%D0%BC-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B5-(24.05.2018))
+* [ООП и архитектура в 3-м проекте (24.05.2018) #hexlet-projects](https://github.com/Hexlet/hexlet-slack-archive/wiki/%D0%9E%D0%9E%D0%9F-%D0%B8-%D0%B0%D1%80%D1%85%D0%B8%D1%82%D0%B5%D0%BA%D1%82%D1%83%D1%80%D0%B0-%D0%B2-3-%D0%BC-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B5-(24.05.2018)-%5B%23hexlet-projects%5D)
 * [В глубь ORM (29.04.2018)](https://github.com/Hexlet/hexlet-slack-archive/wiki/%D0%92-%D0%B3%D0%BB%D1%83%D0%B1%D1%8C-ORM-(29.04.2018))
 * [Про SOLID 20.04.2018](https://github.com/Hexlet/hexlet-slack-archive/wiki/%5B2018-04-20%5D-%D0%93%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%D0%BC-%D0%BF%D1%80%D0%BE-SOLID)
 * [Про REST (#general) 13.04.2018](https://github.com/Hexlet/hexlet-slack-archive/wiki/REST-(%23general)-13.04.2018)
