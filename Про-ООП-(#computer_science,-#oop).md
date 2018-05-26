@@ -1,4 +1,4 @@
-````
+
 kirill.mokevnin [7:07 PM] 
 тест на сообразительность, если вы в языке видите a = obj.rename() - это объектно ориентированный код/язык ? 
 ​это такой опрос, ставьте палец вверх если да и вниз если нет
@@ -10,7 +10,7 @@ shoxel [7:08 PM]
 ставлю вниз
 
 kirill.mokevnin [7:08 PM] 
-можно эмоцию добаить
+можно эмоцию добавить
 
 jack [7:08 PM] 
 черт, я точно читал. но память не хочет возвращать эту инфу в вывод
@@ -36,9 +36,6 @@ jack [7:11 PM]
 azmesmparser [7:12 PM] 
 ну если имя изменяется у obj а rename просто вернет true типо операция завершилась успешно, то ооп, а если ренейм возвращает измененное имя в а то не ооп. я так понимаю
 
-markian.ivanichok [7:12 PM] 
-joined #computer_science
-
 jack [7:13 PM] 
 @azmesmparser:  то есть язык сам ответит, показав какие плюшки в  нем прописаны?
 
@@ -46,7 +43,7 @@ azmesmparser [7:14 PM]
 @jack не понял
 
 shoxel [7:14 PM] 
-@azmesmparser:  название не сообветствует) isrename - тогда true false.
+@azmesmparser:  название не соответствует) isrename - тогда true false.
 
 kirill.mokevnin [7:15 PM] 
 давайте даже так friendNames = user.getFriends().map { friend -> friend.getName() }	(edited)
@@ -103,9 +100,6 @@ kirill.mokevnin [7:20 PM]
 ​[7:20] 
 где изьяны в ваших рассуждениях
 
-juliaya [7:20 PM] 
-joined #computer_science
-
 azmesmparser [7:21 PM] 
 инкапсуляция есть
 
@@ -152,7 +146,7 @@ kirill.mokevnin [7:25 PM]
 мозг отказывается верить в то что это возможно)
 
 ​[7:25] 
-чем отличается getFriends(user) от user.getFriends() ?	(edited)
+`чем отличается getFriends(user) от user.getFriends() ?`
 
 ​[7:25] 
 глобально, не связывая это с вашими любимыми языками
@@ -245,7 +239,7 @@ https://www.dropbox.com/s/bflmjgguemehpki/Screenshot%202015-11-16%2019.32.41.png
 106 функций
 
 shoxel [7:32 PM] 
-но ведь такая запись чаще встречается в я зыках использующих  ООП
+но ведь такая запись чаще встречается в языках использующих  ООП
 
 kirill.mokevnin [7:33 PM] 
 поэтому я и сказал что у вас деформация от этого происходит
@@ -310,9 +304,6 @@ kirill.mokevnin [7:34 PM]
 
 ​[7:38] 
 он будет функциональный, но с точками
-
-gwin [7:38 PM] 
-joined #computer_science
 
 azmesmparser [7:39 PM] 
 если я в руби сделал класс где только ридеры и данные изменить нельзя, тогда объект такого класса по сути тоже константа?
@@ -405,7 +396,7 @@ shoxel [7:44 PM]
 Сколько сейчас человек занимается созданием курсов?
 
 ​[7:48] 
-Не планируте  ли показать работу сокетов на разных яп?
+Не планируете  ли показать работу сокетов на разных яп?
 
 ​[7:48] 
 реализацию*
@@ -426,9 +417,8 @@ vgv [7:55 PM]
 базовые сокеты одинаковы везде
 
 ​[7:55] 
-которые классические блокирующие беркли-сокеты
+которые классические `блокирующие беркли-сокеты`
 
-​[7:56] 
 они очень простые, их сложно сделать как-то “по другому"
 
 ​[7:57] 
@@ -481,11 +471,11 @@ ssnvpa [8:19 PM]
 :grinning:1  
 
 densom [8:20 PM] 
-А, что же тогда ООП, и зачем нужно написанно в 3 главе сикп.
+А, что же тогда ООП, и зачем нужно написано в 3 главе сикп.
 
 vgv [8:25 PM] 
 > Ерланг тоже неблокирующие
-shoxel: разговоры про Erlang затруднены тем, что сам язык с легковесными потоками и он может скрывать от вас блокирующий сокет или нет	(edited)
+shoxel: разговоры про Erlang затруднены тем, что сам язык с легковесными потоками и он может скрывать от вас блокирующий сокет или нет
 
 ​[8:25] 
 я вот сейчас смотрю на функцию accept() в gen_tcp и мне кажется что там обычный блокирующий accept
@@ -533,9 +523,6 @@ libuv - Cross-platform asynchronous I/O
 ​[8:29] 
 "Asynchronous file and file system operations” !!!
 
-tank_bohr [9:10 PM] 
-joined #computer_science. Also, @alvpot joined, @kolandr joined.
-
 
 ----- Today November 17th, 2015 -----
 atosdo [12:35 AM] 
@@ -554,7 +541,7 @@ atosdo [1:34 AM]
 Не знаю, наверное типо домашнее задание.
 
 code4aman [7:28 AM] 
-Тут требование с ОО подходом описать, не обязательно же наследовать комментарий 1 уровня чтобы описать на него ответ, ну есть список каких-то структур, у каждой есть метод(ы), там добавить субкоммент и т.д., общий счётчик... (edited)
+Тут требование с ОО подходом описать, не обязательно же наследовать комментарий 1 уровня чтобы описать на него ответ, ну есть список каких-то структур, у каждой есть метод(ы), там добавить субкоммент и т.д., общий счётчик...
 
 code4aman [7:34 AM] 
 Дядюшка Боб когда говорил про ООП, привёл аналоги 3 "столпов" ООП в Си, назвал это все bullshit маркетологическим, профитом от ООП он назвал инверсию зависимости, когда меняется направление зависимости благодаря интерфейсам
@@ -622,18 +609,15 @@ kirill.mokevnin [11:25 AM]
 не было никогда такой проблемы в том что функции и данные не связаны, вы почитайте классиков
 
 ​[11:26] 
-везде увидите что это была wrong idea	(edited)
-
-mayorovsv [11:29 AM] 
-joined #computer_science
+везде увидите что это была wrong idea
 
 kirill.mokevnin [11:36 AM] 
-Some interesting statements of Alan Kay (one of the Smalltalk creators) about object-oriented programming:
+`Some interesting statements of Alan Kay (one of the Smalltalk creators) about object-oriented programming:
 "My original thought was to have something like recursive biological cells. We have about 10 to the 14th power of cells in our body. That is a hell of a lot more cells than there are nodes on the Internet. Those cells spend almost all of their effort keeping themselves normal. They're self-repairing, and you don't have to stop the organism in order to affect repairs. And then there are some interesting mathematical properties of this kind of thing that also occurred to me, and I called those things objects." [1]
 "So I thought of objects being like biological cells, only able to communicate with messages (so messaging came at the very beginning - it took a while to see how to do messaging in a programming language efficiently enough to be useful)." [2]
 "Object-oriented programming to me means only messaging, encapsulating and hiding state, and extreme late-binding of all things. It could be done in Smalltalk and in LISP. There are possibly other systems in which this is possible, but I'm not aware of them." [3]
 "The big idea is "messaging" - that is what the kernel of Smalltalk/Squeak is all about (and it's something that was never quite completed in our Xerox PARC phase). The key in making great and growable systems is much more to design how its modules communicate rather than what their internal properties and behaviors should be." [4]
-"Until real software engineering is developed, the next best practice is to develop with a dynamic system that has extreme late binding in all aspects." [5]
+"Until real software engineering is developed, the next best practice is to develop with a dynamic system that has extreme late binding in all aspects." [5]`
 
 ​[11:36] 
 выше это фразы алана кея в разное время про суть объектной ориентации
@@ -645,7 +629,7 @@ kirill.mokevnin [11:45 AM]
 https://en.wikipedia.org/wiki/Late_binding
 
 kirill.mokevnin [11:56 AM] 
-Unfortunately, then, Alan Kay made what he would later call one of the biggest mistakes in his lifetime: some of his compiler-savvy colleagues convinced him that he would never be able to implement this efficiently, and in what is probably one of the most tragic instances of premature optimization gone horribly wrong, Kay made two design changes to Smalltalk: he replaced the message-passing execution model with conventional subroutine calls and he introduced the idea of classes.
+`Unfortunately, then, Alan Kay made what he would later call one of the biggest mistakes in his lifetime: some of his compiler-savvy colleagues convinced him that he would never be able to implement this efficiently, and in what is probably one of the most tragic instances of premature optimization gone horribly wrong, Kay made two design changes to Smalltalk: he replaced the message-passing execution model with conventional subroutine calls and he introduced the idea of classes.`
 
 ​[12:00] 
 кто нибудь шокирован тем что алан кей назвал лисп ооп языком?
@@ -685,7 +669,7 @@ kirill.mokevnin [3:45 PM]
 анализ и проектирование это хорошо
 
 ​[3:45] 
-не смотря на то что в uml существуют некоторые типы диаграмм про классы
+несмотря на то что в uml существуют некоторые типы диаграмм про классы
 
 ​[3:45] 
 и ооп в том виде как его видят сейчас
@@ -694,7 +678,7 @@ kirill.mokevnin [3:45 PM]
 то в общем и целом это просто способ анализа уровнем выше
 
 ​[3:46] 
-erd диаграмма будет одинаковая для вашего проекта не зависимо от того на чем вы его будете писать
+erd диаграмма будет одинаковая для вашего проекта независимо от того на чем вы его будете писать
 
 ​[3:47] 
 диаграмма вариантов использования вообще не связана с программированием
@@ -740,7 +724,7 @@ kirill.mokevnin [3:49 PM]
 
 atosdo [3:51 PM] 
 стоп, то есть если я пишу,
-https://goo.gl/EAJM4m
+https://goo.gl/EAJM4m (400)
 Google Docs
 2015-11-17_14-51-19.png (76KB)
 
@@ -777,7 +761,7 @@ Cucumber lets software development teams describe how software should behave in 
 теперь пример из программирования
 
 ​[3:55] 
-https://www.dropbox.com/s/7c8u60tlkftlscw/Screenshot%202015-11-17%2015.55.15.png?dl=0
+https://www.dropbox.com/s/7c8u60tlkftlscw/Screenshot%202015-11-17%2015.55.15.png?dl=0 (200)
 
 ​[3:55] 
 это определение факториала
@@ -798,7 +782,7 @@ atosdo [3:56 PM]
 угу :simple_smile: математика оживает в программе)
 
 kirill.mokevnin [3:57 PM] 
-https://www.dropbox.com/s/4r007z33qt1sk36/Screenshot%202015-11-17%2015.57.46.png?dl=0
+https://www.dropbox.com/s/4r007z33qt1sk36/Screenshot%202015-11-17%2015.57.46.png?dl=0 (200)
 
 kirill.mokevnin [3:57 PM] 
  shared an image: Screenshot 2015-11-17 15.57.46.png 
@@ -806,8 +790,8 @@ Add Comment
 kirill.mokevnin [3:57 PM] 
 вот java/c#
 
-​[3:58] 
-https://www.dropbox.com/s/q4qp0l1gqbea572/Screenshot%202015-11-17%2015.58.15.png?dl=0
+​[3:58] https://www.dropbox.com/s/q4qp0l1gqbea572/Screenshot%202015-11-17%2015.58.15.p
+ng?dl=0 (200)
 
 kirill.mokevnin [3:58 PM] 
  shared an image: Screenshot 2015-11-17 15.58.15.png 
@@ -856,7 +840,7 @@ kirill.mokevnin [4:00 PM]
 
 atosdo [4:00 PM] 
 единственно, что пока не особо ясно. как перевести вот выше этот список в программу на том же лиспе.
-про дверь и собаку)))	(edited)
+про дверь и собаку)))
 
 kirill.mokevnin [4:00 PM] 
 а это не важно лисп у вас или нет	(edited)
@@ -892,7 +876,7 @@ atosdo [4:03 PM]
 Вот код из той книги, хотя там джава, а это шарп.
 
 ​[4:04] 
-https://goo.gl/Kmxhbi
+https://goo.gl/Kmxhbi (400)
 Google Docs
 2015-11-17_15-01-45.png (32KB)
 
@@ -1003,7 +987,7 @@ kirill.mokevnin [4:19 PM]
 вот собственно любая игра
 
 atosdo [4:21 PM] 
-выделяем состояния?	(edited)
+выделяем состояния?
 
 shoxel [4:22 PM] 
 Чтобы дать серверу знать, что ты можешь делать в данный момент
@@ -1123,7 +1107,7 @@ kirill.mokevnin [4:27 PM]
 теперь давайте представим что наш мир это комнаты из них есть переходы и в некоторых комнатах есть предметы, а еще эти предметы иногда там появляются
 
 ​[4:28] 
-типа раз в 10 секунд	(edited)
+типа раз в 10 секунд
 
 ​[4:28] 
 как бы вы сделали этот мир?
@@ -1280,7 +1264,7 @@ ivanlemeshev [4:40 PM]
 да вроде все ясно :smile:
 
 kirill.mokevnin [4:41 PM] 
-https://www.dropbox.com/s/ah01qtenw5ajxj7/Screenshot%202015-11-17%2016.41.06.png?dl=0
+https://www.dropbox.com/s/ah01qtenw5ajxj7/Screenshot%202015-11-17%2016.41.06.png?dl=0 (200)
 
 ​[4:41] 
 вот
@@ -1331,7 +1315,7 @@ kirill.mokevnin [4:44 PM]
 и он дает тебе что надо
 
 ​[4:44] 
-окей, а где этот укзаатель?)
+окей, а где этот указатель?)
 
 ​[4:44] 
 в нашей структуре этого не видно
@@ -1442,10 +1426,10 @@ kirill.mokevnin [4:53 PM]
 мы это и делаем практически
 
 ivanlemeshev [4:55 PM] 
-то есть, есть комныт, есть двери и между ними связи?	(edited)
+то есть, есть комнаты, есть двери и между ними связи?
 
 kirill.mokevnin [4:55 PM] 
-нарисуйте erd диаграмму если сложно
+нарисуйте `erd диаграмму` если сложно
 
 ​[4:55] 
 да
@@ -1565,13 +1549,13 @@ densom [5:05 PM]
 и не сложно
 
 kirill.mokevnin [5:06 PM] 
-и вот таким не хитрым образом мы наращиваем
+и вот таким нехитрым образом мы наращиваем
 
 ​[5:06] 
 и редизайним
 
 ​[5:06] 
-чтобы оно подходило под наши требования	(edited)
+чтобы оно подходило под наши требования
 
 ​[5:06] 
 и мы понимаем флоу и как оно меняется
@@ -1580,5 +1564,4 @@ kirill.mokevnin [5:06 PM]
 как у нас зависимости построены
 
 ​[5:06] 
-мы явно видим что где то дублируется стейт и надо это устранить
-````
+`мы явно видим что где то дублируется стейт и надо это устранить`
