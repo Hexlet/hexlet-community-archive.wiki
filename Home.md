@@ -3,7 +3,7 @@
 В [слак-чате Хекслета](http://slack-ru.hexlet.io/) каждый день проходят интересные и полезные беседы. Здесь мы сохраняем лучшие из них. 
 
 Правки и добавления приветствуются. 
-* [Про MVС для толстых и тонких клиентов](https://github.com/Hexlet/hexlet-slack-archive/wiki/mvc-для-толстых-и-тонких)
+* [Про MVС для толстых и тонких клиентов](https://github.com/Hexlet/hexlet-slack-archive/wiki/%D0%9F%D1%80%D0%BE-MVC-%D0%B8-%D0%B5%D0%B3%D0%BE-%D0%BE%D1%82%D0%BB%D0%B8%D1%87%D0%B8%D1%8F-%D0%B4%D0%BB%D1%8F-%D1%82%D0%BE%D0%BB%D1%81%D1%82%D1%8B%D1%85-%D0%B8-%D1%82%D0%BE%D0%BD%D0%BA%D0%B8%D1%85-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9)
 * [Про веб сервера (7.06.2018)](https://github.com/Hexlet/hexlet-slack-archive/wiki/%D0%9F%D1%80%D0%BE-%D0%B2%D0%B5%D0%B1-%D1%81%D0%B5%D1%80%D0%B2%D0%B5%D1%80%D0%B0-(7.06.2018))
 * [ООП и архитектура в 3-м проекте (24.05.2018) #hexlet-projects](https://github.com/Hexlet/hexlet-slack-archive/wiki/%D0%9E%D0%9E%D0%9F-%D0%B8-%D0%B0%D1%80%D1%85%D0%B8%D1%82%D0%B5%D0%BA%D1%82%D1%83%D1%80%D0%B0-%D0%B2-3-%D0%BC-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B5-(24.05.2018)-%5B%23hexlet-projects%5D)
 * [В глубь ORM (29.04.2018)](https://github.com/Hexlet/hexlet-slack-archive/wiki/%D0%92-%D0%B3%D0%BB%D1%83%D0%B1%D1%8C-ORM-(29.04.2018))
