@@ -65,7 +65,7 @@ _Orchestrates data and business logic._
 _Loads and saves from the server._  
 _Emits events when data changes_.  
 **View**  
-L_istens for changes and renders UI._  
+_Listens for changes and renders UI._  
 _Handles user input and interactivity._  
 _Sends captured input to the model._  
 _A View is an atomic chunk of user interface. It often renders the data from a specific model, or number of models — but views can also be data-less chunks of UI that stand alone. Models should be generally unaware of views. Instead, views listen to the model “change” events, and react or re-render themselves appropriately._
@@ -190,9 +190,9 @@ point212 [09:37]
 
 kirill.mokevnin [09:37]  
 http://wiki.squeak.org/squeak/1767  
-_The **view **manages the graphical and/or textual output to the portion of the bitmapped display that is allocated to its application._  
+_The **view** manages the graphical and/or textual output to the portion of the bitmapped display that is allocated to its application._  
 
-_he **controller** interprets the mouse and keyboard inputs from the user, commanding the model and/or the view to change as appropriate._  
+_The **controller** interprets the mouse and keyboard inputs from the user, commanding the model and/or the view to change as appropriate._  
 
 _Finally, the **model** manages the behavior and data of the application domain, responds to requests for information about its state (usually from the view), and responds to instructions to change state (usually from the controller)._  
 
