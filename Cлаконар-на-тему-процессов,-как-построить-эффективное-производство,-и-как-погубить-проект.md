@@ -506,7 +506,7 @@ Agafonov Evgeny [10:09 PM]
 kirill.mokevnin [10:09 PM]
 у большинства все же не так, и понятное дело так делать нельзя
 среда разработки должна быть у каждого своя
-что касается настройки и изменений (edited)
+что касается настройки и изменений
 вот выше много было про “у нас клевое ридми”
 на 5 экранов
 а если что то поменяется?
@@ -642,15 +642,6 @@ Aleksandr Bakimatov [10:16 PM]
 kirill.mokevnin [10:17 PM]
 https://github.com/hexlet-basics/hexlet_basics/blob/master/make-compose.mk вот то самое ридми которое одновременно код
 make-compose.mk
-```compose-build:
-    docker-compose build
-
-compose:
-    docker-compose up```
- Show more
-hexlet-basics/hexlet_basicsAdded by GitHub
-
-
 
 
 Anton [10:17 PM]
