@@ -1,4 +1,4 @@
-kirill.mokevnin [9:36 PM]
+```kirill.mokevnin [9:36 PM]
 @channel через 4 минуты слаконар на тему процессов, как построить эффективное производство, и как погубить проект.
 
 Alexander Shakun [9:37 PM]
