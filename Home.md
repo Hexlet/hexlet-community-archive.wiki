@@ -3,6 +3,7 @@
 В [слак-чате Хекслета](http://slack-ru.hexlet.io/) каждый день проходят интересные и полезные беседы. Здесь мы сохраняем лучшие из них. 
 
 Правки и добавления приветствуются.
+* [Передача сообщений в языках программирования (29.06.19 #js #ruby #php #lisp #smalltalk)](https://github.com/Hexlet/hexlet-slack-archive/wiki/%5B2019-06-29%5D-%D0%9F%D0%B5%D1%80%D0%B5%D0%B4%D0%B0%D1%87%D0%B0-%D1%81%D0%BE%D0%BE%D0%B1%D1%89%D0%B5%D0%BD%D0%B8%D0%B9-%D0%B2-%D1%8F%D0%B7%D1%8B%D0%BA%D0%B0%D1%85-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F)
 * [Для чего подходит Django, Django vs RoR (26.06.2019 #python)](https://github.com/Hexlet/hexlet-slack-archive/wiki/[2019-06-26]-Для-чего-подходит-Django,-Django-vs-RoR)
 * [Софтскилз (англ. soft skills) (10.06.2019)](https://github.com/Hexlet/hexlet-slack-archive/wiki/%5B2019-06-10%5D-%D0%A1%D0%BE%D1%84%D1%82%D1%81%D0%BA%D0%B8%D0%BB%D0%B7-(%D0%B0%D0%BD%D0%B3%D0%BB.-soft-skills))
 * [Кирилл Мокевнин об автоматах 10.05.2019](https://github.com/Hexlet/hexlet-slack-archive/wiki/%D0%9A%D0%B8%D1%80%D0%B8%D0%BB%D0%BB-%D0%9C%D0%BE%D0%BA%D0%B5%D0%B2%D0%BD%D0%B8%D0%BD-%D0%BE%D0%B1-%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B0%D1%85)
