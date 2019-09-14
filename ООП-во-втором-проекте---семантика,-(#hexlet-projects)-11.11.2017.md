@@ -1689,9 +1689,7 @@ https://medium.com/@cscalfani/goodbye-object-oriented-programming-a59cda4c0e53 �
 Medium
 Goodbye, Object Oriented Programming – Charles Scalfani – Medium
 I’ve been programming in Object Oriented languages for decades. The first OO language I used was C++ and then Smalltalk and finally .NET…
-Reading time
-----------------
-10 min read
+Reading time 10 min read
 
 (350 kB)
 Jul 23rd, 2016 at 9:03 PM
@@ -1958,7 +1956,8 @@ kirill.mokevnin [6:14 PM]
 пишут те кто приходят с обычной императивщины
 
 [6:15] 
- ```;; comp is the transducer equivalent to thrush
+ ```
+  ;; comp is the transducer equivalent to thrush
 
   ;; An example of using the "thread-last" macro to get
   ;; the sum of the first 10 even squares.
@@ -1968,7 +1967,7 @@ kirill.mokevnin [6:14 PM]
       (take 10)
       (reduce +))
   ;;=> 1140
-    ```
+```
 
 [6:15] 
 попробуй это перепиши на вложенность, получится такой ад что никто не поймет никогда
