@@ -1976,10 +1976,12 @@ kirill.mokevnin [6:14 PM]
 причем лиспам круче чем многим, у них такие штуки не встроены в ядро, а делаются макросами
 
 mPut [6:17 PM] 
-```(define(sum - odd - squares tree)(accumulate +
+```
+(define(sum - odd - squares tree)(accumulate +
       (map square
         (filter odd ?
-          (enumerate - tree tree))) ```
+          (enumerate - tree tree))) 
+```
 (edited)
 
 kirill.mokevnin [6:17 PM] 
