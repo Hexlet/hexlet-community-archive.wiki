@@ -7,35 +7,16 @@ Gyorgy Darvas (Дьордь Дарваш) 20:09
  
 kirill.mokevnin 20:12
 я там могу вредные советы еще выделить из этих
+
 https://github.com/peter-gribanov/clean-code-php/blob/ru/README.md#аргументы-функций-в-идеале-два-или-меньше – вот это хорошо/плохо должно по совершенно другому критерию оцениваться
-README.md
-# Чистый код на PHP
 
-## Содержание
 
-  1. [Введение](#Введение)
- Show more
-<https://github.com/peter-gribanov/clean-code-php|peter-gribanov/clean-code-php>peter-gribanov/clean-code-php | Added by GitHub
-https://github.com/peter-gribanov/clean-code-php/blob/ru/README.md#функции-должны-делать-что-то-одно вот это лажа полная
-README.md
-# Чистый код на PHP
-
-## Содержание
-
-  1. [Введение](#Введение)
- Show more
-<https://github.com/peter-gribanov/clean-code-php|peter-gribanov/clean-code-php>peter-gribanov/clean-code-php | Added by GitHub
-так просто не работает. Тут другой критерий
+https://github.com/peter-gribanov/clean-code-php/blob/ru/README.md#функции-должны-делать-что-то-одно вот это лажа полная. так просто не работает. Тут другой критерий.
 это дядя боб SRP типа для функций определил, но оно так не работает
+
+
 https://github.com/peter-gribanov/clean-code-php/blob/ru/README.md#функции-должны-быть-лишь-одним-уровнем-абстракции идея важная (тут целую книгу нужно писать), но блин, показывать как пример хорошего разбиения три разных класса вместо просто функций
-README.md
-# Чистый код на PHP
 
-## Содержание
-
-  1. [Введение](#Введение)
- Show more
-<https://github.com/peter-gribanov/clean-code-php|peter-gribanov/clean-code-php>peter-gribanov/clean-code-php | Added by GitHub
 это эребор
 вводить состояние там где был просто процесс
 и потом все начинают думать что классы это решение всех проблем (нет)
