@@ -254,123 +254,96 @@ kirill.mokevnin 20:42
 
 Kirill Samsonov 20:43
 Ну там есть парочка ничего таких)
+
 kirill.mokevnin 20:43
 в инете тьма вот таких статей https://dev.to/bosepchuk/why-i-cant-recommend-clean-architecture-by-robert-c-martin-ofd
 The DEV CommunityThe DEV Community
 Why I can't recommend Clean Architecture by Robert C Martin
-Software architecture is an important topic. Let me explain why you might want to skip reading Clean Architecture and what you should read instead.(41 kB)
-https://res.cloudinary.com/practicaldev/image/fetch/s--EvPYKfzv--/c_imagga_scale,f_auto,fl_progressive,h_500,q_auto,w_1000/https://thepracticaldev.s3.amazonaws.com/i/ni67jvkaxclrf5e0lob9.jpg
-Kirill Samsonov 20:43
-Кстати тут советы по руби были
+Software architecture is an important topic. Let me explain why you might want to skip reading Clean Architecture and what you should read instead.
+
 kirill.mokevnin 20:44
 это касается большинства его книг
+
 Kirill Samsonov 20:44
+Кстати тут советы по руби были
 Там на класс 100 строк ограничение
 https://habr.com/ru/post/181434/
 ХабрХабр
 Правила для разработчиков от Sandi Metz
-В январе этого года, Sandi Metz представила свои правила для разработчиков в эфире подкаста Ruby Rogues. Примерно в это же время, я и моя команда начали новый пр...(29 kB)
-https://habr.com/share/post/181434/f44d3c0d6676c9845d6b4a0c607f3267/?v=1
+В январе этого года, Sandi Metz представила свои правила для разработчиков в эфире подкаста Ruby Rogues. Примерно в это же время, я и моя команда начали новый пр...
+
 kirill.mokevnin 20:44
 можно как в си шарпе, класс разбить на 100 файлов
 :kekeke:
+
 Kirill Samsonov 20:44
 Ладно это еще ничего
 на метод 5 строк
 чтобы нельзя было делать if else elseif
 :facepalm:
-1
 
 Я немножко был удивлен честно говоря
-irastypain:rocket: 20:46
-Делаешь просто все эти if elsif else гардами.
-:roll_safe:
-1
-:batya:
-1
+
+irastypain 20:46
+Делаешь просто все эти if elsif else гардами. :batya:
 
 Kirill Samsonov 20:47
 Все советы из серии делай только так и никак иначе, вот тебе ограничения и без какого либо контекста они все какие-то странные
-irastypain:rocket: 20:48
+
+irastypain 20:48
 С одной стороны в этом есть рациональное зерно. Некая стандартизация кодирования.
-Igor Morozov:qlean: 20:48
+
+Igor Morozov 20:48
 ты думаешь, почему меня считали поехавшим, когда я втирал про расово верное использование монадок в руби? вот попробуй дать десятку программистов один контекст перед тем, как вы внедрите что-то
+
 kirill.mokevnin 20:49
 правильно, не надо туда слушать, ты сюда слушай, меня
-:kolobok:
-5
 
 Kirill Samsonov 20:50
-Ты же не написал книгу, которая известная во всем мире миллионными тиражом, в которой хуевые советы
+Ты же не написал книгу, которая известная во всем мире миллионными тиражом, в которой х***ые советы
+
 Так что извини
+
 Igor Morozov:qlean: 20:50
-я думал, это Остер сделал :thinking:
-:heavy_plus_sign:
-1
+я думал, это Остер сделал
 
-
-
-
-5 replies
-Last reply today at 20:53View thread
 kirill.mokevnin 20:50
 https://github.com/gitlabhq/gitlabhq/blob/master/app/controllers/projects_controller.rb 100 строк? не не слышал
 app/controllers/projects_controller.rb
-```
-# frozen_string_literal: true
-class ProjectsController < Projects::ApplicationController
- include API::Helpers::RelatedResourcesHelpers
- include IssuableCollections
- include ExtractsPath
- Show more
-<https://github.com/gitlabhq/gitlabhq|gitlabhq/gitlabhq>gitlabhq/gitlabhq | Added by GitHub
-:cry:
-1
 
 kirill.mokevnin 20:51
 https://github.com/gitlabhq/gitlabhq/blob/master/app/models/user.rb 1774
 app/models/user.rb
-```
-# frozen_string_literal: true
-require 'carrierwave/orm/activerecord'
-class User < ApplicationRecord
- extend Gitlab::ConfigHelper
- include Gitlab::ConfigHelper
- include Gitlab::SQL::Pattern
- include AfterCommitQueue
- Show more
-<https://github.com/gitlabhq/gitlabhq|gitlabhq/gitlabhq>gitlabhq/gitlabhq | Added by GitHub
 
-1 reply
-Today at 20:52View thread
-kirill.mokevnin 20:51
 https://github.com/gitlabhq/gitlabhq/blob/master/app/models/user.rb#L1430
-app/models/user.rb:1430
-    return if ::Gitlab::Database.read_only?
-<https://github.com/gitlabhq/gitlabhq|gitlabhq/gitlabhq>gitlabhq/gitlabhq | Added by GitHub
+
 в юзере > ::gitlab::Database.read_only? !!!!
-irastypain:rocket: 20:52
+
+в юзере проверка доступности базы для чтения через глобальную мать ее переменную!
+
+irastypain 20:52
 По-моему, модель User везде просто километровая простыня.
-:yes:
-2
 
 kirill.mokevnin 20:52
-в юзере проверка доступности базы для чтения через глобальную мать ее переменную!
 Не везде
+
 на хекслете юзер 400 строк из которых связи это 150, автоматы строк на 70 и остальное это геттеры бизнес логики
-Igor Morozov:qlean: 20:53
+
+Igor Morozov 20:53
 местами простыня просто в консерны вынесена? :thinking:
 
-
-6 replies
-Last reply today at 22:05View thread
 kirill.mokevnin 20:53
 can_use_paid_features? в таком духе
+
 консернов нет
+
 а хотя вру, пара есть, но там четкое отделение логики выборок например
+
 мы выносим это в слой репозиториев
+
 ну и для простоты инклюдим во внутрь просто чтобы не писать против ветра
-irastypain:rocket: 20:54
+
+irastypain 20:54
 Ну а как же всякие там скоупы?
 kirill.mokevnin 20:54
 репозиторий
