@@ -352,7 +352,6 @@ kirill.mokevnin 20:54
 hexlet-cv видел?
 
 https://github.com/Hexlet/hexlet-cv/blob/master/app/repositories/user_repository.rb
-app/repositories/user_repository.rb
 
 irastypain 20:55
 Да, видел. Но это ж крошечный проект.
