@@ -345,53 +345,50 @@ can_use_paid_features? в таком духе
 
 irastypain 20:54
 Ну а как же всякие там скоупы?
+
 kirill.mokevnin 20:54
 репозиторий
-kirill.mokevnin 20:54
+
 hexlet-cv видел?
 
-
-2 replies
-Last reply today at 20:57View thread
-kirill.mokevnin 20:54
 https://github.com/Hexlet/hexlet-cv/blob/master/app/repositories/user_repository.rb
 app/repositories/user_repository.rb
-# frozen_string_literal: true
 
-module UserRepository
-  extend ActiveSupport::Concern
-
- Show more
-<https://github.com/Hexlet/hexlet-cv|Hexlet/hexlet-cv>Hexlet/hexlet-cv | Added by GitHub
-irastypain:rocket: 20:55
+irastypain 20:55
 Да, видел. Но это ж крошечный проект.
+
 kirill.mokevnin 20:56
 но а какая разница? принцип то не меняется
 будет много скуопов, будет больше кода в репозитории
 но сложность от этого не увеличится, потому что есть разделение по зонам ответственности
-irastypain:rocket: 20:57
+
+irastypain 20:57
 Но это да, модель - это не про таблицу в БД.
+
 kirill.mokevnin 20:58
 в теории да, на практике конечно не учитывать нельзя
+
 но выборки явно надо уносить
 это помогает понимать кто за что отвечает и не забивать на архтиктуру
+
 irastypain:rocket: 20:58
 Ещё, конечно, можно всякие QueryObject’ы делать.
+
 kirill.mokevnin 20:58
 потому что если видишь много грязи в одном месте, то перестаешь понимать что хорошо а что плохо
 поэтому мы юзера держим таким, что там только логика
-автоматы те же
-подавляющее большинство методов в юзере такие https://www.dropbox.com/s/wyruewdjat57n5d/Screenshot%202019-10-27%2014.59.15.png?dl=0
-Screenshot 2019-10-27 14.59.15.png 
-Screenshot 2019-10-27 14.59.15.png
 
+автоматы те же
+
+подавляющее большинство методов в юзере такие https://www.dropbox.com/s/wyruewdjat57n5d/Screenshot%202019-10-27%2014.59.15.png?dl=0
 
 это чистая логика
-то что и должно быть тут (хотя иногда есть пересечения с авторизацией, которая тут уже не должна быть) (edited) 
+
+то что и должно быть тут (хотя иногда есть пересечения с авторизацией, которая тут уже не должна быть)
+
 irastypain:rocket: 21:00
 По сути одни предикаты.
+
 kirill.mokevnin 21:00
-плюс возможно какие-то рассчеты
-но они как правило представляют из себя чистые функции
-или не совсем чистые, но они отдельно
+плюс возможно какие-то рассчеты, но они как правило представляют из себя чистые функции, или не совсем чистые, но они отдельно,
 потому что это процессы
