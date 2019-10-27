@@ -1,7 +1,6 @@
 Kirill Samsonov 19:36
 https://github.com/devSchacht/clean-code-javascript на заметку тем, кто не читал Clean Code или не дружит с англ, выжимка best practice
 
- 
 Gyorgy Darvas (Дьордь Дарваш) 20:09
 ну и для  php есть https://github.com/peter-gribanov/clean-code-php/blob/ru/README.md
  
@@ -236,21 +235,24 @@ Code Clean там вообще очень много странных совет
 
 kirill.mokevnin 20:42
 именно поэтому у нас в рекомендованных есть совершенный код но нет чистого кода
+
 и там на хабре в статье тоже показано
-он говорит одно а в коде делает абсолютно другое
-показывает не эквивалентные примеры
+
+он говорит одно а в коде делает абсолютно другое,
+показывает не эквивалентные примеры,
 передергивает
 
 Kirill Samsonov 20:42
-TLDR совершенный код - топчик, чистый код - говно
+**TLDR совершенный код - топчик, чистый код - говно**
+
+* для людей без критического мышления
+
 kirill.mokevnin 20:42
 так вот все те советы они по чистому коду
-Kirill Samsonov 20:42
-* для людей без критического мышления
-kirill.mokevnin 20:43
+
 представь как это влияет
+
 Kirill Samsonov 20:43
-подытожил
 Ну там есть парочка ничего таких)
 kirill.mokevnin 20:43
 в инете тьма вот таких статей https://dev.to/bosepchuk/why-i-cant-recommend-clean-architecture-by-robert-c-martin-ofd
