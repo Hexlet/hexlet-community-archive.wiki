@@ -20,52 +20,22 @@ https://github.com/peter-gribanov/clean-code-php/blob/ru/README.md#функци�
 это эребор
 вводить состояние там где был просто процесс
 и потом все начинают думать что классы это решение всех проблем (нет)
-https://github.com/peter-gribanov/clean-code-php/blob/ru/README.md#не-используйте-флаги-в-качестве-параметров-функций вопрос поднят хороший, но вывод неверный
-README.md
-# Чистый код на PHP
 
-## Содержание
+https://github.com/peter-gribanov/clean-code-php/blob/ru/README.md#не-используйте-флаги-в-качестве-параметров-функций вопрос поднят хороший, но вывод неверный. потому что флаг это не обязательно “разные вещи”, соответственно решение может быть совершенно другим
 
-  1. [Введение](#Введение)
- Show more
-<https://github.com/peter-gribanov/clean-code-php|peter-gribanov/clean-code-php>peter-gribanov/clean-code-php | Added by GitHub
-потому что флаг это не обязательно “разные вещи”
-соответственно решение может быть совершенно другим
-https://github.com/peter-gribanov/clean-code-php/blob/ru/README.md#не-пишите-в-глобальные-функции вот это полный булшит. Опять классы ни к селу ни к городу.
-README.md
-# Чистый код на PHP
+https://github.com/peter-gribanov/clean-code-php/blob/ru/README.md#не-пишите-в-глобальные-функции вот это полный булшит. Опять классы ни к селу ни к городу. Инверсия зависимостей и глобальные переменные проблема ортогональная тому как хранятся данные
 
-## Содержание
-
-  1. [Введение](#Введение)
- Show more
-<https://github.com/peter-gribanov/clean-code-php|peter-gribanov/clean-code-php>peter-gribanov/clean-code-php | Added by GitHub
-Инверсия зависимостей и глобальные переменные проблема ортогональная тому как хранятся данные
 второе вообще не важно для рассматриваемой темы “избегайте глобалов”
+
 https://github.com/peter-gribanov/clean-code-php/blob/ru/README.md#не-используйте-шаблон-одиночка-singleton
 описанные проблемы только частично раскрывают проблему и частично притягивают за уши то чего там нет.
-README.md
-# Чистый код на PHP
 
-## Содержание
-
-  1. [Введение](#Введение)
- Show more
-<https://github.com/peter-gribanov/clean-code-php|peter-gribanov/clean-code-php>peter-gribanov/clean-code-php | Added by GitHub
 https://github.com/peter-gribanov/clean-code-php/blob/ru/README.md#избегайте-условных-выражений
-вот это опять передргивание
-README.md
-# Чистый код на PHP
+вот это опять передргивание, имеют смысл оба подхода, все зависит от ситуации. Причем ни один из них не лучшего другого. Это давно известная тема и называется **expression problem**
 
-## Содержание
-
-  1. [Введение](#Введение)
- Show more
-<https://github.com/peter-gribanov/clean-code-php|peter-gribanov/clean-code-php>peter-gribanov/clean-code-php | Added by GitHub
-имеют смысл оба подхода, все зависит от ситуации. Причем ни один из них не лучшего другого. Это давно известная тема и называется expression problem
 ну а показывать что любой свитч надо менять на такое количество классов (сколько кейсов) это ваще простите жесть
-дальше устал
-)
+
+дальше устал )
 к этой книге всегда было много претензий
 могу сказать что с тех пор как дядя боб ее написал, он многое переосознал
 если кто читает его блог
