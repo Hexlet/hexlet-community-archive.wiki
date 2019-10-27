@@ -1,29 +1,10 @@
 Kirill Samsonov 19:36
 https://github.com/devSchacht/clean-code-javascript на заметку тем, кто не читал Clean Code или не дружит с англ, выжимка best practice
-devSchacht/clean-code-javascript
-:bathtub: Адаптированные для JavaScript концепции Чистого кода
-Stars
-92
-Language
-JavaScript
-<https://github.com/devSchacht/clean-code-javascript|devSchacht/clean-code-javascript>devSchacht/clean-code-javascript | Apr 9th, 2017 | Added by GitHub
-:+1:
-1
 
-
-
-2 replies
-Last reply today at 20:46View thread
+ 
 Gyorgy Darvas (Дьордь Дарваш) 20:09
 ну и для  php есть https://github.com/peter-gribanov/clean-code-php/blob/ru/README.md
-README.md
-# Чистый код на PHP
-
-## Содержание
-
-  1. [Введение](#Введение)
- Show more
-<https://github.com/peter-gribanov/clean-code-php|peter-gribanov/clean-code-php>peter-gribanov/clean-code-php | Added by GitHub
+ 
 kirill.mokevnin 20:12
 я там могу вредные советы еще выделить из этих
 https://github.com/peter-gribanov/clean-code-php/blob/ru/README.md#аргументы-функций-в-идеале-два-или-меньше – вот это хорошо/плохо должно по совершенно другому критерию оцениваться
