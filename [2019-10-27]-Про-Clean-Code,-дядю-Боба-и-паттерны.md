@@ -1,7 +1,7 @@
 Kirill Samsonov 19:36
 https://github.com/devSchacht/clean-code-javascript на заметку тем, кто не читал Clean Code или не дружит с англ, выжимка best practice
 
-Gyorgy Darvas (Дьордь Дарваш) 20:09
+Дьордь Дарваш 20:09
 ну и для  php есть https://github.com/peter-gribanov/clean-code-php/blob/ru/README.md
  
 kirill.mokevnin 20:12
@@ -46,7 +46,7 @@ fluent interface можно и нужно всегда использовать 
 :bleat-man:
 могу разложить все это
 
-Gyorgy Darvas (Дьордь Дарваш) 20:26
+Дьордь Дарваш 20:26
 лучше в письменном виде
 
 kirill.mokevnin 20:26
