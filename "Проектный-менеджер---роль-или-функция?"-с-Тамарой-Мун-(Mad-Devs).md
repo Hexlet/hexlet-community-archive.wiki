@@ -94,6 +94,7 @@ MadDevs крутые
 
 **Denis Stebunov**
 > случалось ли такое
+
 ну, как минимум один раз случалось точно, на моем примере. У меня получилось разработчик -> пм -> разработчик -> пм+разработчик
 
 **DeepSound**
@@ -242,6 +243,7 @@ Learning rests on our grasp of what we’re doing well, not on what we’re doin
 
 **Evgeny Degtev**
 > Похвала всегда мне казалась лицемерной
+
 Возможно, что у вас занижена самооценка.
 
 **vtm**
@@ -353,6 +355,7 @@ Learning rests on our grasp of what we’re doing well, not on what we’re doin
 
 **Evgeny Degtev**
 > взрослые люди это абстракция, этого нет. Всё как в школе, только обстановка другая
+
 Просто абстракции текут.
 
 **Павел**
