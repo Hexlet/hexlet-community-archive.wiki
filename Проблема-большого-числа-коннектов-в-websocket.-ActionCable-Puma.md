@@ -180,7 +180,7 @@ action cable никак не гарантирует соблюдение пос�
 
 **zzet**
 
-![](https://imgur.com/jWz4iXg)
+(https://imgur.com/jWz4iXg)
 
 это комната. Пока 1 пользователь сидит - она занята
 
@@ -417,4 +417,4 @@ _HEY is already doing 30,000 web requests per minute. Huge shoutout to the @base
 **Александр Пащенко** я не дочитал. но fork вроде как создаёт новый процесс. а тред, создается другим системным вызовом. Хотя тут у меня нет 100% уверенности
 
 **Alexander Pavlyut** @vtm в презе hey.com (https://www.youtube.com/watch?v=UCeYTysLyGI) есть комментарий про водителя
-![](https://imgur.com/95H0cAT)
+(https://imgur.com/95H0cAT)
