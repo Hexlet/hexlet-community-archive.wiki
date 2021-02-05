@@ -45,9 +45,9 @@ ___________________
 
 Данные правила основаны на правилах поведения других проектов с открытым исходным кодом, в частности:
 
-[https://opensource.guide/code-of-conduct/](https://opensource.guide/code-of-conduct/)
-[https://www.contributor-covenant.org/](https://www.contributor-covenant.org/) 
-[https://www.elastic.co/community/codeofconduct](https://www.elastic.co/community/codeofconduct)
-[https://www.mozilla.org/en-US/about/governance/policies/participation/](https://www.mozilla.org/en-US/about/governance/policies/participation/)
-[https://ubuntu.com/community/code-of-conduct ](https://ubuntu.com/community/code-of-conduct )
-[https://kde.org/code-of-conduct/](https://kde.org/code-of-conduct/)
+* [https://opensource.guide/code-of-conduct/](https://opensource.guide/code-of-conduct/)
+* [https://www.contributor-covenant.org/](https://www.contributor-covenant.org/) 
+* [https://www.elastic.co/community/codeofconduct](https://www.elastic.co/community/codeofconduct)
+* [https://www.mozilla.org/en-US/about/governance/policies/participation/](https://www.mozilla.org/en-US/about/governance/policies/participation/)
+* [https://ubuntu.com/community/code-of-conduct ](https://ubuntu.com/community/code-of-conduct )
+* [https://kde.org/code-of-conduct/](https://kde.org/code-of-conduct/)
