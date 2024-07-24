@@ -3,6 +3,10 @@
 В [комьюнити-чате Хекслета](https://t.me/hexletcommunity) каждый день проходят интересные и полезные беседы. Здесь мы сохраняем лучшие из них. 
 
 Правки и добавления приветствуются.
+* [[2024 28 06] Телетекст. Зачем нужно код‐ревью и как его проводить](https://github.com/Hexlet/hexlet-slack-archive/wiki/%5B2024-28-06%5D-Телетекст.-Зачем-нужно-код%E2%80%90ревью-и-как-его-проводить)
+* [[2024 28 06] Телетекст. Обзор self‐hosting и open‐source решений для создания независимого локального интернета](https://github.com/Hexlet/hexlet-slack-archive/wiki/%5B2024-28-06%5D-Телетекст.-Обзор-self%E2%80%90hosting-и-open%E2%80%90source-решений-для-создания-независимого-локального-интернета)
+* [[2024 28 06] Телетекст. Профиль на Linkedin, который забустит карьеру](https://github.com/Hexlet/hexlet-slack-archive/wiki/%5B2024-28-06%5D-Телетекст.-Профиль-на-Linkedin,-который-забустит-карьеру)
+* [[2024 28 06] Телетекст. Тестирование в Ruby on Rails](https://github.com/Hexlet/hexlet-slack-archive/wiki/%5B2024-28-06%5D-Телетекст.-Тестирование-в-Ruby-on-Rails)
 * [Про сервисный слой [22.09.2023]](https://github.com/Hexlet/hexlet-slack-archive/wiki/%D0%9F%D1%80%D0%BE-%D1%81%D0%B5%D1%80%D0%B2%D0%B8%D1%81%D0%BD%D1%8B%D0%B9-%D1%81%D0%BB%D0%BE%D0%B9-%5B22.09.2023%5D)
 * [Как откликаться на вакансии программиста. Кирилл Мокевнин (05.01.2023)](https://github.com/Hexlet/hexlet-slack-archive/wiki/%D0%9A%D0%B0%D0%BA-%D0%BE%D1%82%D0%BA%D0%BB%D0%B8%D0%BA%D0%B0%D1%82%D1%8C%D1%81%D1%8F-%D0%BD%D0%B0-%D0%B2%D0%B0%D0%BA%D0%B0%D0%BD%D1%81%D0%B8%D0%B8-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%81%D1%82%D0%B0.-%D0%9A%D0%B8%D1%80%D0%B8%D0%BB%D0%BB-%D0%9C%D0%BE%D0%BA%D0%B5%D0%B2%D0%BD%D0%B8%D0%BD-(05.01.2023))
 * [Ревью профилей в гитхабе. Что указывать, как оформлять. Кирилл Мокевнин [26.04.2022]](https://github.com/Hexlet/hexlet-slack-archive/wiki/%D0%A0%D0%B5%D0%B2%D1%8C%D1%8E-%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D0%B5%D0%B9-%D0%B2-%D0%B3%D0%B8%D1%82%D1%85%D0%B0%D0%B1%D0%B5.-%D0%9A%D0%B8%D1%80%D0%B8%D0%BB%D0%BB-%D0%9C%D0%BE%D0%BA%D0%B5%D0%B2%D0%BD%D0%B8%D0%BD-%5B26.04.2022%5D)
