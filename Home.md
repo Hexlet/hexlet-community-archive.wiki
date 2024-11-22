@@ -4,6 +4,7 @@
 
 Правки и добавления приветствуются.
 
+* [[2024 22 11] Teletext. PHP Безопасность](https://github.com/Hexlet/hexlet-slack-archive/wiki/%5B2024-22-11%5D-Teletext.-PHP-Security)
 * [[2024 03 10] Телетекст. Основные метрики продукта](https://github.com/Hexlet/hexlet-slack-archive/wiki/%5B2024-03-10%5D-Teletext.-Key-product-metrics)
 * [[2024 28 06] Телетекст. Зачем нужно код‐ревью и как его проводить](https://github.com/Hexlet/hexlet-slack-archive/wiki/%5B2024-28-06%5D--Teletext.-Why-do-you-need-a-code-review-and-how-to-conduct-it)
 * [[2024 28 06] Телетекст. Обзор self‐hosting и open‐source решений для создания независимого локального интернета](https://github.com/Hexlet/hexlet-slack-archive/wiki/%5B2024-28-06%5D-Teletext.-Review-of-self%E2%80%90hosting-and-open%E2%80%90source-solutions-for-creating-an-independent-local-Internet)
