@@ -4,7 +4,7 @@
 
 Правки и добавления приветствуются.
 
-* [2025 27 03] Телетекст. Обработка ошибок в Go](https://github.com/Hexlet/hexlet-slack-archive/wiki/%5B2025-27-03%5D-Teletext.-Error-Handling-in-Go)
+* [[2025 27 03] Телетекст. Обработка ошибок в Go](https://github.com/Hexlet/hexlet-slack-archive/wiki/%5B2025-27-03%5D-Teletext.-Error-Handling-in-Go)
 * [[2025 18 02] Телетекст. Собеседование с HR-специалистом](https://github.com/Hexlet/hexlet-slack-archive/wiki/%5B2025-18-10%5D-Teletext.-interview-with-an-HR-specialist)
 * [[2024 20 12] Телетекст. Плюсы и минусы написания запросов с ORM и на SQL](https://github.com/Hexlet/hexlet-slack-archive/wiki/%5B2024-20-12%5D-Teletext.-Pros-and-cons-of-writing-queries-with-ORM-and-in-SQL)
 * [[2024 21 11] Телетекст. PHP Безопасность](https://github.com/Hexlet/hexlet-slack-archive/wiki/%5B2024-21-11%5D-Teletext.-PHP-Security)
